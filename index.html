@@ -183,27 +183,39 @@ footer .wrap{border-top:1px solid #2a3f5a;padding-top:1.5rem;display:flex;justif
   *{transition:none!important;animation:none!important}
   .log .l{opacity:1;transform:none}
 }
+/* Idioma */
+.nav .wrap{justify-content:flex-start}
+.brand{margin-right:auto}
+.lang{display:inline-flex;border:1px solid var(--line);border-radius:999px;padding:2px;background:var(--white);margin-left:1.6rem}
+.lang button{font:inherit;font-size:.85rem;font-weight:600;border:0;background:none;padding:.3rem .7rem;border-radius:999px;cursor:pointer;color:var(--ink-soft)}
+.lang button[aria-pressed="true"]{background:var(--ink);color:#fff}
+.menu-btn{margin-left:.6rem}
+@media (max-width:760px){.lang{margin-left:0}}
 </style>
 </head>
 <body data-mode="defensa">
-<a class="skip" href="#sobre-mi">Saltar al contenido</a>
+<a class="skip" href="#sobre-mi" data-i18n="skip">Saltar al contenido</a>
 
 <header class="nav">
   <div class="wrap">
-    <a class="brand" href="#inicio" aria-label="Aroa Solaz, ir al inicio">
+    <a class="brand" href="#inicio" aria-label="Aroa Solaz, ir al inicio" data-i18n-aria="brandLabel">
       <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 2 4 7v8c0 7.5 5.1 13.4 12 15 6.9-1.6 12-7.5 12-15V7z" fill="#12243A"/><path d="M16 6v20c-4.8-1.4-8-5.7-8-11V9.6z" fill="#1F6FEB"/></svg>
       Aroa Solaz
     </a>
-    <button class="menu-btn" aria-expanded="false" aria-controls="menu">Menú</button>
-    <nav aria-label="Secciones">
+    <nav aria-label="Secciones" data-i18n-aria="navLabel">
       <ul id="menu">
-        <li><a href="#sobre-mi">Sobre mí</a></li>
-        <li><a href="#ruta">Mi ruta</a></li>
-        <li><a href="#habilidades">Habilidades</a></li>
-        <li><a href="#laboratorios">Laboratorios</a></li>
-        <li><a href="#contacto">Contacto</a></li>
+        <li><a href="#sobre-mi" data-i18n="navAbout">Sobre mí</a></li>
+        <li><a href="#ruta" data-i18n="navPath">Mi ruta</a></li>
+        <li><a href="#habilidades" data-i18n="navSkills">Habilidades</a></li>
+        <li><a href="#laboratorios" data-i18n="navLabs">Laboratorios</a></li>
+        <li><a href="#contacto" data-i18n="navContact">Contacto</a></li>
       </ul>
     </nav>
+    <div class="lang" role="group" aria-label="Idioma / Language">
+      <button type="button" data-lang="es" aria-pressed="true" lang="es" title="Ver en español">ES</button>
+      <button type="button" data-lang="en" aria-pressed="false" lang="en" title="View in English">EN</button>
+    </div>
+    <button class="menu-btn" aria-expanded="false" aria-controls="menu">Menú</button>
   </div>
 </header>
 
@@ -212,20 +224,20 @@ footer .wrap{border-top:1px solid #2a3f5a;padding-top:1.5rem;display:flex;justif
     <div class="wrap">
       <div>
         <div class="who">
-          <img src="https://github.com/aroasacriswork-boop.png?size=128" alt="Foto de Aroa Solaz" width="64" height="64">
-          <p><strong>Abierta a oportunidades</strong>Vivo en España</p>
+          <img src="https://github.com/aroasacriswork-boop.png?size=128" alt="Foto de Aroa Solaz" data-i18n-alt="photoAlt" width="64" height="64">
+          <p><strong data-i18n="open">Abierta a oportunidades</strong><span data-i18n="based">Vivo en España</span></p>
         </div>
-        <h1>Aroa Solaz<span>Analista SOC y pentester junior</span></h1>
-        <p class="lead">Detecto amenazas analizando tráfico y logs, y pongo a prueba sistemas con pentesting autorizado. Documento todo lo que aprendo en mis laboratorios.</p>
+        <h1>Aroa Solaz<span data-i18n="role">Analista SOC y pentester junior</span></h1>
+        <p class="lead" data-i18n="lead">Detecto amenazas analizando tráfico y logs, y pongo a prueba sistemas con pentesting autorizado. Documento todo lo que aprendo en mis laboratorios.</p>
         <div class="actions">
-          <a class="btn btn-main" href="https://github.com/aroasacriswork-boop/laboratorios">Ver mis laboratorios</a>
-          <a class="btn btn-alt" href="#contacto">Contactar</a>
+          <a class="btn btn-main" href="https://github.com/aroasacriswork-boop/laboratorios" data-i18n="ctaLabs">Ver mis laboratorios</a>
+          <a class="btn btn-alt" href="#contacto" data-i18n="ctaContact">Contactar</a>
         </div>
       </div>
 
-      <div class="log" role="img" aria-label="Registro de trayectoria: eJPTv2 y CompTIA Security+ conseguidas; ASIR e inglés en curso; objetivo, analista SOC y pentester junior.">
-        <div class="log-bar"><span class="dots"><i></i><i></i><i></i></span><span>trayectoria.log</span></div>
-<pre aria-hidden="true"><span class="l"><span class="prompt">aroa@soc:~$</span> cat trayectoria.log</span><span class="l"><span class="ok">[OK]</span>       eJPTv2 · Junior Penetration Tester</span><span class="l"><span class="ok">[OK]</span>       CompTIA Security+</span><span class="l"><span class="cur">[EN CURSO]</span> CFGS ASIR</span><span class="l"><span class="cur">[EN CURSO]</span> Inglés con EF English</span><span class="l"><span class="goal">[OBJETIVO]</span> Analista SOC y pentester junior</span><span class="l"><span class="prompt">aroa@soc:~$</span> <span class="cursor"></span></span></pre>
+      <div class="log" role="img" aria-label="Registro de trayectoria: eJPTv2 y CompTIA Security+ conseguidas; ASIR e inglés en curso; objetivo, analista SOC y pentester junior." data-i18n-aria="logLabel">
+        <div class="log-bar"><span class="dots"><i></i><i></i><i></i></span><span data-i18n="logFile">trayectoria.log</span></div>
+<pre aria-hidden="true"><span class="l" data-i18n="log0"><span class="prompt">aroa@soc:~$</span> cat trayectoria.log</span><span class="l" data-i18n="log1"><span class="ok">[OK]</span>       eJPTv2 · Junior Penetration Tester</span><span class="l" data-i18n="log2"><span class="ok">[OK]</span>       CompTIA Security+</span><span class="l" data-i18n="log3"><span class="cur">[EN CURSO]</span> CFGS ASIR</span><span class="l" data-i18n="log4"><span class="cur">[EN CURSO]</span> Inglés con EF English</span><span class="l" data-i18n="log5"><span class="goal">[OBJETIVO]</span> Analista SOC y pentester junior</span><span class="l"><span class="prompt">aroa@soc:~$</span> <span class="cursor"></span></span></pre>
       </div>
     </div>
   </div>
@@ -233,15 +245,15 @@ footer .wrap{border-top:1px solid #2a3f5a;padding-top:1.5rem;display:flex;justif
   <section id="sobre-mi">
     <div class="wrap cols">
       <div>
-        <h2>Sobre mí</h2>
-        <p>Trabajo la ciberseguridad desde los dos lados. En <strong>defensa</strong>, analizo tráfico de red y logs para detectar e investigar amenazas. En <strong>ataque</strong>, hago pentesting de redes y aplicaciones web en entornos autorizados.</p>
-        <p>Estudio el CFGS de Administración de Sistemas Informáticos en Red (ASIR) y busco mi primera oportunidad en un equipo SOC o de pentesting.</p>
+        <h2 data-i18n="aboutTitle">Sobre mí</h2>
+        <p data-i18n="about1">Trabajo la ciberseguridad desde los dos lados. En <strong>defensa</strong>, analizo tráfico de red y logs para detectar e investigar amenazas. En <strong>ataque</strong>, hago pentesting de redes y aplicaciones web en entornos autorizados.</p>
+        <p data-i18n="about2">Estudio el CFGS de Administración de Sistemas Informáticos en Red (ASIR) y busco mi primera oportunidad en un equipo SOC o de pentesting.</p>
       </div>
       <div>
-        <h2>Certificaciones</h2>
+        <h2 data-i18n="certsTitle">Certificaciones</h2>
         <div class="certs">
-          <div class="cert"><h3>eJPTv2</h3><p>Junior Penetration Tester, de INE Security</p></div>
-          <div class="cert"><h3>CompTIA Security+</h3><p>Fundamentos de seguridad, de CompTIA</p></div>
+          <div class="cert"><h3>eJPTv2</h3><p data-i18n="cert1">Junior Penetration Tester, de INE Security</p></div>
+          <div class="cert"><h3>CompTIA Security+</h3><p data-i18n="cert2">Fundamentos de seguridad, de CompTIA</p></div>
         </div>
       </div>
     </div>
@@ -249,57 +261,57 @@ footer .wrap{border-top:1px solid #2a3f5a;padding-top:1.5rem;display:flex;justif
 
   <section id="ruta">
     <div class="wrap">
-      <h2>Mi ruta</h2>
-      <p class="intro">De dónde vengo y hacia dónde voy.</p>
+      <h2 data-i18n="pathTitle">Mi ruta</h2>
+      <p class="intro" data-i18n="pathIntro">De dónde vengo y hacia dónde voy.</p>
       <ol class="route">
-        <li class="now"><span class="n" aria-hidden="true"></span><h3>CFGS ASIR</h3><p>Sistemas y redes</p><span class="state">En curso</span></li>
-        <li class="done"><span class="n" aria-hidden="true"></span><h3>eJPTv2</h3><p>Pentesting</p><span class="state">Conseguida</span></li>
-        <li class="done"><span class="n" aria-hidden="true"></span><h3>CompTIA Security+</h3><p>Seguridad</p><span class="state">Conseguida</span></li>
-        <li class="next"><span class="n" aria-hidden="true"></span><h3>Analista SOC y pentester junior</h3><p>Primer puesto</p><span class="state">Próximo objetivo</span></li>
-        <li class="next"><span class="n" aria-hidden="true"></span><h3>Especialización senior</h3><p>Crecer en el sector</p><span class="state">Objetivo</span></li>
+        <li class="now"><span class="n" aria-hidden="true"></span><h3 data-i18n="p1t">CFGS ASIR</h3><p data-i18n="p1d">Sistemas y redes</p><span class="state" data-i18n="stNow">En curso</span></li>
+        <li class="done"><span class="n" aria-hidden="true"></span><h3>eJPTv2</h3><p data-i18n="p2d">Pentesting</p><span class="state" data-i18n="stDone">Conseguida</span></li>
+        <li class="done"><span class="n" aria-hidden="true"></span><h3>CompTIA Security+</h3><p data-i18n="p3d">Seguridad</p><span class="state" data-i18n="stDone2">Conseguida</span></li>
+        <li class="next"><span class="n" aria-hidden="true"></span><h3 data-i18n="p4t">Analista SOC y pentester junior</h3><p data-i18n="p4d">Primer puesto</p><span class="state" data-i18n="stNext">Próximo objetivo</span></li>
+        <li class="next"><span class="n" aria-hidden="true"></span><h3 data-i18n="p5t">Especialización senior</h3><p data-i18n="p5d">Crecer en el sector</p><span class="state" data-i18n="stGoal">Objetivo</span></li>
       </ol>
     </div>
   </section>
 
   <section id="habilidades">
     <div class="wrap">
-      <h2>Habilidades</h2>
-      <p class="intro">Elige un lado para ver lo que hago en cada uno.</p>
-      <div class="switch" role="tablist" aria-label="Tipo de habilidades">
-        <button role="tab" id="tab-defensa" aria-selected="true" aria-controls="panel-defensa" data-mode="defensa">Defensa</button>
-        <button role="tab" id="tab-ataque" aria-selected="false" aria-controls="panel-ataque" data-mode="ataque" tabindex="-1">Ataque</button>
+      <h2 data-i18n="skillsTitle">Habilidades</h2>
+      <p class="intro" data-i18n="skillsIntro">Elige un lado para ver lo que hago en cada uno.</p>
+      <div class="switch" role="tablist" aria-label="Tipo de habilidades" data-i18n-aria="skillsTabs">
+        <button role="tab" id="tab-defensa" aria-selected="true" aria-controls="panel-defensa" data-mode="defensa" data-i18n="tabDef">Defensa</button>
+        <button role="tab" id="tab-ataque" aria-selected="false" aria-controls="panel-ataque" data-mode="ataque" tabindex="-1" data-i18n="tabAtk">Ataque</button>
       </div>
 
       <div class="panel" role="tabpanel" id="panel-defensa" aria-labelledby="tab-defensa">
         <div>
-          <h3>Blue Team y SOC</h3>
-          <p class="sub">Detectar, investigar y responder.</p>
+          <h3 data-i18n="defTitle">Blue Team y SOC</h3>
+          <p class="sub" data-i18n="defSub">Detectar, investigar y responder.</p>
           <ul class="skills">
-            <li>Análisis de tráfico de red con Wireshark</li>
-            <li>Detección e investigación de amenazas</li>
-            <li>Análisis de logs y respuesta a incidentes</li>
-            <li>Administración y bastionado de sistemas Linux y Windows</li>
+            <li data-i18n="def1">Análisis de tráfico de red con Wireshark</li>
+            <li data-i18n="def2">Detección e investigación de amenazas</li>
+            <li data-i18n="def3">Análisis de logs y respuesta a incidentes</li>
+            <li data-i18n="def4">Administración y bastionado de sistemas Linux y Windows</li>
           </ul>
         </div>
         <div class="tools">
-          <h4>Herramientas</h4>
+          <h4 data-i18n="tools1">Herramientas</h4>
           <ul class="chips"><li>Wireshark</li><li>Linux</li><li>Windows</li><li>Bash</li><li>Git</li></ul>
         </div>
       </div>
 
       <div class="panel" role="tabpanel" id="panel-ataque" aria-labelledby="tab-ataque" hidden>
         <div>
-          <h3>Pentesting</h3>
-          <p class="sub">Encontrar los fallos antes que un atacante.</p>
+          <h3 data-i18n="atkTitle">Pentesting</h3>
+          <p class="sub" data-i18n="atkSub">Encontrar los fallos antes que un atacante.</p>
           <ul class="skills">
-            <li>Reconocimiento y enumeración de redes con Nmap</li>
-            <li>Explotación y post-explotación con Metasploit</li>
-            <li>Pentesting de aplicaciones web con Burp Suite (OWASP Top 10)</li>
-            <li>Iniciándome en bug bounty en HackerOne</li>
+            <li data-i18n="atk1">Reconocimiento y enumeración de redes con Nmap</li>
+            <li data-i18n="atk2">Explotación y post-explotación con Metasploit</li>
+            <li data-i18n="atk3">Pentesting de aplicaciones web con Burp Suite (OWASP Top 10)</li>
+            <li data-i18n="atk4">Iniciándome en bug bounty en HackerOne</li>
           </ul>
         </div>
         <div class="tools">
-          <h4>Herramientas</h4>
+          <h4 data-i18n="tools2">Herramientas</h4>
           <ul class="chips"><li>Kali Linux</li><li>Nmap</li><li>Burp Suite</li><li>Metasploit</li><li>Bash</li></ul>
         </div>
       </div>
@@ -308,36 +320,36 @@ footer .wrap{border-top:1px solid #2a3f5a;padding-top:1.5rem;display:flex;justif
 
   <section id="laboratorios">
     <div class="wrap">
-      <h2>Laboratorios</h2>
-      <p class="intro">Todo lo que practico queda documentado en mi repositorio de GitHub.</p>
+      <h2 data-i18n="labsTitle">Laboratorios</h2>
+      <p class="intro" data-i18n="labsIntro">Todo lo que practico queda documentado en mi repositorio de GitHub.</p>
       <ul class="labs">
-        <li><a href="https://github.com/aroasacriswork-boop/laboratorios/tree/main/01-evolucion"><span class="ico" aria-hidden="true">📈</span><span><h3>Mi evolución</h3><p>Mis hitos y lo que estoy aprendiendo ahora</p></span><span class="go">Abrir</span></a></li>
-        <li><a href="https://github.com/aroasacriswork-boop/laboratorios/tree/main/02-laboratorios-resueltos"><span class="ico" aria-hidden="true">🧪</span><span><h3>Laboratorios resueltos</h3><p>Writeups paso a paso de labs y máquinas en plataformas autorizadas</p></span><span class="go">Abrir</span></a></li>
-        <li><a href="https://github.com/aroasacriswork-boop/laboratorios/tree/main/03-investigaciones"><span class="ico" aria-hidden="true">🔍</span><span><h3>Investigaciones</h3><p>Análisis de incidentes, vulnerabilidades y amenazas reales</p></span><span class="go">Abrir</span></a></li>
-        <li><a href="https://github.com/aroasacriswork-boop/laboratorios/tree/main/04-casos-soc"><span class="ico" aria-hidden="true">🛡️</span><span><h3>Casos prácticos SOC</h3><p>Análisis de tráfico y logs para detectar amenazas</p></span><span class="go">Abrir</span></a></li>
+        <li><a href="https://github.com/aroasacriswork-boop/laboratorios/tree/main/01-evolucion"><span class="ico" aria-hidden="true">📈</span><span><h3 data-i18n="lab1t">Mi evolución</h3><p data-i18n="lab1d">Mis hitos y lo que estoy aprendiendo ahora</p></span><span class="go" data-i18n="open1">Abrir</span></a></li>
+        <li><a href="https://github.com/aroasacriswork-boop/laboratorios/tree/main/02-laboratorios-resueltos"><span class="ico" aria-hidden="true">🧪</span><span><h3 data-i18n="lab2t">Laboratorios resueltos</h3><p data-i18n="lab2d">Writeups paso a paso de labs y máquinas en plataformas autorizadas</p></span><span class="go" data-i18n="open2">Abrir</span></a></li>
+        <li><a href="https://github.com/aroasacriswork-boop/laboratorios/tree/main/03-investigaciones"><span class="ico" aria-hidden="true">🔍</span><span><h3 data-i18n="lab3t">Investigaciones</h3><p data-i18n="lab3d">Análisis de incidentes, vulnerabilidades y amenazas reales</p></span><span class="go" data-i18n="open3">Abrir</span></a></li>
+        <li><a href="https://github.com/aroasacriswork-boop/laboratorios/tree/main/04-casos-soc"><span class="ico" aria-hidden="true">🛡️</span><span><h3 data-i18n="lab4t">Casos prácticos SOC</h3><p data-i18n="lab4d">Análisis de tráfico y logs para detectar amenazas</p></span><span class="go" data-i18n="open4">Abrir</span></a></li>
       </ul>
-      <p class="repo-link"><a class="btn btn-alt" href="https://github.com/aroasacriswork-boop/laboratorios">Ver el repositorio completo</a></p>
+      <p class="repo-link"><a class="btn btn-alt" href="https://github.com/aroasacriswork-boop/laboratorios" data-i18n="repoBtn">Ver el repositorio completo</a></p>
     </div>
   </section>
 
   <section id="etica">
     <div class="wrap">
-      <h2>Ética</h2>
-      <p class="intro">Mi trabajo se rige por los principios del hacking ético.</p>
+      <h2 data-i18n="ethTitle">Ética</h2>
+      <p class="intro" data-i18n="ethIntro">Mi trabajo se rige por los principios del hacking ético.</p>
       <ul class="ethics">
-        <li><strong>Solo con autorización</strong><span>Únicamente pruebo sistemas propios o aquellos para los que tengo permiso explícito y un alcance definido.</span></li>
-        <li><strong>Laboratorios controlados</strong><span>Todo lo que publico lo he hecho en laboratorios propios o en plataformas que lo autorizan.</span></li>
-        <li><strong>Divulgación responsable</strong><span>Si encuentro una vulnerabilidad, la comunico de forma privada a quien corresponde.</span></li>
-        <li><strong>Confidencialidad</strong><span>Nunca publico datos personales, credenciales ni información de empresas o clientes.</span></li>
-        <li><strong>Fin educativo y defensivo</strong><span>Comparto lo que aprendo para ayudar a proteger sistemas, nunca para causar daño.</span></li>
+        <li><strong data-i18n="e1t">Solo con autorización</strong><span data-i18n="e1d">Únicamente pruebo sistemas propios o aquellos para los que tengo permiso explícito y un alcance definido.</span></li>
+        <li><strong data-i18n="e2t">Laboratorios controlados</strong><span data-i18n="e2d">Todo lo que publico lo he hecho en laboratorios propios o en plataformas que lo autorizan.</span></li>
+        <li><strong data-i18n="e3t">Divulgación responsable</strong><span data-i18n="e3d">Si encuentro una vulnerabilidad, la comunico de forma privada a quien corresponde.</span></li>
+        <li><strong data-i18n="e4t">Confidencialidad</strong><span data-i18n="e4d">Nunca publico datos personales, credenciales ni información de empresas o clientes.</span></li>
+        <li><strong data-i18n="e5t">Fin educativo y defensivo</strong><span data-i18n="e5d">Comparto lo que aprendo para ayudar a proteger sistemas, nunca para causar daño.</span></li>
       </ul>
     </div>
   </section>
 
   <section class="contact" id="contacto">
     <div class="wrap">
-      <h2>¿Hablamos?</h2>
-      <p class="intro">Estoy abierta a oportunidades como analista SOC o pentester junior.</p>
+      <h2 data-i18n="contactTitle">¿Hablamos?</h2>
+      <p class="intro" data-i18n="contactIntro">Estoy abierta a oportunidades como analista SOC o pentester junior.</p>
       <div class="mail">
         <a href="mailto:aroasacris.work@gmail.com">aroasacris.work@gmail.com</a>
         <button class="copy" type="button" data-email="aroasacris.work@gmail.com">Copiar email</button>
@@ -352,12 +364,122 @@ footer .wrap{border-top:1px solid #2a3f5a;padding-top:1.5rem;display:flex;justif
 </main>
 
 <footer>
-  <div class="wrap"><span>© 2026 Aroa Solaz</span><span>Publicado en GitHub Pages</span></div>
+  <div class="wrap"><span>© 2026 Aroa Solaz</span><span data-i18n="footer">Publicado en GitHub Pages</span></div>
 </footer>
 
 <script>
 (function(){
   var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  // Textos en inglés (el español está en el propio HTML)
+  var EN = {
+    skip: 'Skip to content',
+    navAbout: 'About', navPath: 'My path', navSkills: 'Skills', navLabs: 'Labs', navContact: 'Contact',
+    open: 'Open to opportunities', based: 'Based in Spain',
+    role: 'SOC analyst and junior pentester',
+    lead: 'I detect threats by analysing traffic and logs, and I test systems through authorised penetration testing. I document everything I learn in my labs.',
+    ctaLabs: 'See my labs', ctaContact: 'Get in touch',
+    logFile: 'career.log',
+    log0: '<span class="prompt">aroa@soc:~$</span> cat career.log',
+    log1: '<span class="ok">[OK]</span>       eJPTv2 · Junior Penetration Tester',
+    log2: '<span class="ok">[OK]</span>       CompTIA Security+',
+    log3: '<span class="cur">[ONGOING]</span>  ASIR vocational degree',
+    log4: '<span class="cur">[ONGOING]</span>  English with EF English',
+    log5: '<span class="goal">[TARGET]</span>   SOC analyst and junior pentester',
+    aboutTitle: 'About me',
+    about1: 'I work on cybersecurity from both sides. On <strong>defence</strong>, I analyse network traffic and logs to detect and investigate threats. On <strong>offence</strong>, I carry out penetration testing of networks and web applications in authorised environments.',
+    about2: 'I am studying a Higher Vocational Degree in Network Systems Administration (ASIR) and I am looking for my first role in a SOC or penetration testing team.',
+    certsTitle: 'Certifications',
+    cert1: 'Junior Penetration Tester, by INE Security',
+    cert2: 'Security fundamentals, by CompTIA',
+    pathTitle: 'My path', pathIntro: 'Where I come from and where I am heading.',
+    p1t: 'ASIR degree', p1d: 'Systems and networks', stNow: 'In progress',
+    p2d: 'Penetration testing', stDone: 'Achieved',
+    p3d: 'Security', stDone2: 'Achieved',
+    p4t: 'SOC analyst and junior pentester', p4d: 'First role', stNext: 'Next goal',
+    p5t: 'Senior specialisation', p5d: 'Grow in the field', stGoal: 'Goal',
+    skillsTitle: 'Skills', skillsIntro: 'Pick a side to see what I do on each.',
+    tabDef: 'Defence', tabAtk: 'Offence',
+    defTitle: 'Blue Team and SOC', defSub: 'Detect, investigate and respond.',
+    def1: 'Network traffic analysis with Wireshark',
+    def2: 'Threat detection and investigation',
+    def3: 'Log analysis and incident response',
+    def4: 'Linux and Windows system administration and hardening',
+    tools1: 'Tools', tools2: 'Tools',
+    atkTitle: 'Penetration testing', atkSub: 'Finding the flaws before an attacker does.',
+    atk1: 'Network reconnaissance and enumeration with Nmap',
+    atk2: 'Exploitation and post-exploitation with Metasploit',
+    atk3: 'Web application penetration testing with Burp Suite (OWASP Top 10)',
+    atk4: 'Getting started in bug bounty on HackerOne',
+    labsTitle: 'Labs', labsIntro: 'Everything I practise is documented in my GitHub repository (written in Spanish).',
+    lab1t: 'My progress', lab1d: 'My milestones and what I am learning now',
+    lab2t: 'Solved labs', lab2d: 'Step-by-step writeups of labs and machines on authorised platforms',
+    lab3t: 'Investigations', lab3d: 'Analysis of real incidents, vulnerabilities and threats',
+    lab4t: 'SOC case studies', lab4d: 'Traffic and log analysis to detect threats',
+    open1: 'Open', open2: 'Open', open3: 'Open', open4: 'Open',
+    repoBtn: 'See the full repository',
+    ethTitle: 'Ethics', ethIntro: 'My work follows the principles of ethical hacking.',
+    e1t: 'Authorised testing only', e1d: 'I only test my own systems or those I have explicit permission and a defined scope for.',
+    e2t: 'Controlled labs', e2d: 'Everything I publish was done in my own labs or on platforms that allow it.',
+    e3t: 'Responsible disclosure', e3d: 'If I find a vulnerability, I report it privately to the right people.',
+    e4t: 'Confidentiality', e4d: 'I never publish personal data, credentials or company or client information.',
+    e5t: 'Educational and defensive purpose', e5d: 'I share what I learn to help protect systems, never to cause harm.',
+    contactTitle: 'Let’s talk', contactIntro: 'I am open to opportunities as a SOC analyst or junior pentester.',
+    footer: 'Published on GitHub Pages'
+  };
+  var EN_ATTR = {
+    brandLabel: 'Aroa Solaz, back to top', navLabel: 'Sections', skillsTabs: 'Skill type',
+    logLabel: 'Career log: eJPTv2 and CompTIA Security+ achieved; ASIR degree and English in progress; target, SOC analyst and junior pentester.',
+    photoAlt: 'Photo of Aroa Solaz'
+  };
+  var UI = {
+    es: { title: 'Aroa Solaz | Analista SOC y pentester junior', desc: 'Porfolio de Aroa Solaz, analista SOC y pentester junior en España. eJPTv2 y CompTIA Security+.', menu: 'Menú', close: 'Cerrar', copy: 'Copiar email', copied: 'Email copiado', copyFail: 'No se pudo copiar. Selecciona el email y cópialo a mano.' },
+    en: { title: 'Aroa Solaz | SOC analyst and junior pentester', desc: 'Portfolio of Aroa Solaz, SOC analyst and junior pentester based in Spain. eJPTv2 and CompTIA Security+.', menu: 'Menu', close: 'Close', copy: 'Copy email', copied: 'Email copied', copyFail: 'Could not copy. Select the email and copy it manually.' }
+  };
+
+  // Guardar el español original
+  var textNodes = Array.prototype.slice.call(document.querySelectorAll('[data-i18n]'));
+  var ariaNodes = Array.prototype.slice.call(document.querySelectorAll('[data-i18n-aria]'));
+  var altNodes = Array.prototype.slice.call(document.querySelectorAll('[data-i18n-alt]'));
+  var ES = {}, ES_ATTR = {};
+  textNodes.forEach(function(n){ ES[n.dataset.i18n] = n.innerHTML; });
+  ariaNodes.forEach(function(n){ ES_ATTR[n.dataset.i18nAria] = n.getAttribute('aria-label'); });
+  altNodes.forEach(function(n){ ES_ATTR[n.dataset.i18nAlt] = n.getAttribute('alt'); });
+
+  var lang = 'es';
+  var btn = document.querySelector('.menu-btn');
+  var menu = document.getElementById('menu');
+  var copy = document.querySelector('.copy');
+  var status = document.querySelector('.copied');
+  var langBtns = Array.prototype.slice.call(document.querySelectorAll('.lang button'));
+  var metaDesc = document.querySelector('meta[name="description"]');
+
+  function setLang(l, save){
+    lang = l;
+    var t = l === 'en' ? EN : ES, a = l === 'en' ? EN_ATTR : ES_ATTR;
+    textNodes.forEach(function(n){ var v = t[n.dataset.i18n]; if (v != null) n.innerHTML = v; });
+    ariaNodes.forEach(function(n){ var v = a[n.dataset.i18nAria]; if (v != null) n.setAttribute('aria-label', v); });
+    altNodes.forEach(function(n){ var v = a[n.dataset.i18nAlt]; if (v != null) n.setAttribute('alt', v); });
+    document.documentElement.lang = l;
+    document.title = UI[l].title;
+    if (metaDesc) metaDesc.setAttribute('content', UI[l].desc);
+    btn.textContent = menu.classList.contains('open') ? UI[l].close : UI[l].menu;
+    copy.textContent = UI[l].copy;
+    status.textContent = '';
+    langBtns.forEach(function(b){ b.setAttribute('aria-pressed', b.dataset.lang === l); });
+    if (save) {
+      try { localStorage.setItem('lang', l); } catch (e) {}
+      try { history.replaceState(null, '', (l === 'en' ? '?lang=en' : location.pathname) + location.hash); } catch (e) {}
+    }
+  }
+  langBtns.forEach(function(b){ b.addEventListener('click', function(){ setLang(b.dataset.lang, true); }); });
+
+  // Idioma inicial: ?lang= en la dirección, luego la elección guardada, luego el idioma del navegador
+  var q = null, saved = null;
+  try { q = new URLSearchParams(location.search).get('lang'); } catch (e) {}
+  try { saved = localStorage.getItem('lang'); } catch (e) {}
+  var initial = (q === 'en' || q === 'es') ? q : (saved === 'en' || saved === 'es') ? saved : ((navigator.language || 'es').toLowerCase().indexOf('es') === 0 ? 'es' : 'en');
+  if (initial === 'en') setLang('en', false);
 
   // Registro: las líneas aparecen una a una al cargar
   var lines = document.querySelectorAll('.log .l');
@@ -388,28 +510,24 @@ footer .wrap{border-top:1px solid #2a3f5a;padding-top:1.5rem;display:flex;justif
   });
 
   // Copiar email
-  var copy = document.querySelector('.copy');
-  var status = document.querySelector('.copied');
   copy.addEventListener('click', function(){
     var email = copy.dataset.email;
-    var done = function(){ copy.textContent = 'Email copiado'; setTimeout(function(){ copy.textContent = 'Copiar email'; }, 2000); };
+    var done = function(){ copy.textContent = UI[lang].copied; setTimeout(function(){ copy.textContent = UI[lang].copy; }, 2000); };
     if (navigator.clipboard) {
-      navigator.clipboard.writeText(email).then(done, function(){ status.textContent = 'No se pudo copiar. Selecciona el email y cópialo a mano.'; });
+      navigator.clipboard.writeText(email).then(done, function(){ status.textContent = UI[lang].copyFail; });
     } else {
-      status.textContent = 'Tu navegador no permite copiar. Selecciona el email y cópialo a mano.';
+      status.textContent = UI[lang].copyFail;
     }
   });
 
   // Menú en móvil
-  var btn = document.querySelector('.menu-btn');
-  var menu = document.getElementById('menu');
   btn.addEventListener('click', function(){
     var open = menu.classList.toggle('open');
     btn.setAttribute('aria-expanded', open);
-    btn.textContent = open ? 'Cerrar' : 'Menú';
+    btn.textContent = open ? UI[lang].close : UI[lang].menu;
   });
   menu.addEventListener('click', function(e){
-    if (e.target.tagName === 'A') { menu.classList.remove('open'); btn.setAttribute('aria-expanded', false); btn.textContent = 'Menú'; }
+    if (e.target.tagName === 'A') { menu.classList.remove('open'); btn.setAttribute('aria-expanded', false); btn.textContent = UI[lang].menu; }
   });
 
   // Sección activa en el menú
