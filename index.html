@@ -147,6 +147,7 @@ section{padding:6rem 0}
 .cert .issuer{margin:0 0 .7rem;color:var(--muted)}
 .cert .ok{display:inline-flex;align-items:center;gap:.35rem;font-size:.82rem;font-weight:600;color:var(--green);background:var(--green-tint);padding:.2rem .6rem;border-radius:999px}
 .cert .ok .ico{width:14px;height:14px}
+.cert .ok.wip{color:var(--amber);background:var(--amber-tint)}
 
 /* Laboratorios */
 .labs{display:grid;grid-template-columns:repeat(2,1fr);gap:1.2rem;list-style:none;margin:0 0 2rem;padding:0}
@@ -284,15 +285,15 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:.6rem
           <a class="btn btn-ghost" href="#contacto" data-i18n="ctaContact">Contactar</a>
         </div>
         <div class="trust reveal" style="--d:.34s">
-          <span data-i18n="certified">Certificada en</span>
+          <span data-i18n="certified">Certificaciones</span>
           <b><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg>eJPTv2</b>
-          <b><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg>CompTIA Security+</b>
+          <b>CompTIA Security+ <span data-i18n="secPlusWip">· en proceso</span></b>
         </div>
       </div>
       <div class="portrait reveal" style="--d:.2s">
         <img src="https://github.com/aroasacriswork-boop.png?size=460" alt="Foto de Aroa Solaz" data-i18n-alt="photoAlt" width="380" height="380">
         <div class="badge b1"><span class="tick"><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg></span><span><strong>eJPTv2</strong><span data-i18n="badgeOk1">Certificada</span></span></div>
-        <div class="badge b2"><span class="tick"><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg></span><span><strong>Security+</strong><span data-i18n="badgeOk2">Certificada</span></span></div>
+        <div class="badge b2"><span class="tick"><svg class="ico" aria-hidden="true"><use href="#i-book"/></svg></span><span><strong>Security+</strong><span data-i18n="badgeOk2">En proceso</span></span></div>
       </div>
     </div>
   </div>
@@ -334,7 +335,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:.6rem
           <p class="sub" data-i18n="eduSub">Aprendo cada día y lo documento.</p>
           <ul class="ticks">
             <li data-i18n="edu1">CFGS en Administración de Sistemas Informáticos en Red (ASIR), en curso</li>
-            <li data-i18n="edu2">Inglés con EF English, en curso</li>
+            <li data-i18n="edu2">Inglés con EF English, nivel B2 (en proceso)</li>
             <li data-i18n="edu3">Laboratorios y writeups publicados en GitHub</li>
           </ul>
           <ul class="chips" aria-label="Herramientas" data-i18n-aria="toolsLabel3"><li>Git</li><li>GitHub</li></ul>
@@ -353,7 +354,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:.6rem
       <ol class="timeline" id="timeline">
         <li class="step now reveal"><span class="node"><svg class="ico" aria-hidden="true"><use href="#i-net"/></svg></span><div class="step-body"><div class="step-top"><h3 data-i18n="s1t">CFGS ASIR</h3><span class="tag" data-i18n="tagNow">En curso</span></div><p data-i18n="s1d">Administración de sistemas y redes.</p></div></li>
         <li class="step done reveal"><span class="node"><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg></span><div class="step-body"><div class="step-top"><h3>eJPTv2</h3><span class="tag" data-i18n="tagDone1">Conseguida</span></div><p data-i18n="s2d">Certificación práctica de pentesting de INE Security.</p></div></li>
-        <li class="step done reveal"><span class="node"><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg></span><div class="step-body"><div class="step-top"><h3>CompTIA Security+</h3><span class="tag" data-i18n="tagDone2">Conseguida</span></div><p data-i18n="s3d">Fundamentos de seguridad reconocidos internacionalmente.</p></div></li>
+        <li class="step now reveal"><span class="node"><svg class="ico" aria-hidden="true"><use href="#i-book"/></svg></span><div class="step-body"><div class="step-top"><h3>CompTIA Security+</h3><span class="tag" data-i18n="tagDone2">En proceso</span></div><p data-i18n="s3d">Fundamentos de seguridad reconocidos internacionalmente.</p></div></li>
         <li class="step next reveal"><span class="node"><svg class="ico" aria-hidden="true"><use href="#i-flag"/></svg></span><div class="step-body"><div class="step-top"><h3 data-i18n="s4t">Analista SOC y pentester junior</h3><span class="tag" data-i18n="tagNext">Próximo objetivo</span></div><p data-i18n="s4d">Mi primer puesto en un equipo de seguridad.</p></div></li>
         <li class="step next reveal"><span class="node"><svg class="ico" aria-hidden="true"><use href="#i-star"/></svg></span><div class="step-body"><div class="step-top"><h3 data-i18n="s5t">Especialización senior</h3><span class="tag" data-i18n="tagGoal">Objetivo</span></div><p data-i18n="s5d">Crecer y especializarme en el sector.</p></div></li>
       </ol>
@@ -373,7 +374,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:.6rem
         </article>
         <article class="cert reveal" style="--d:.1s">
           <span class="seal"><svg class="ico" aria-hidden="true"><use href="#i-shield"/></svg></span>
-          <div><h3>CompTIA Security+</h3><p class="issuer" data-i18n="cert2">Fundamentos de seguridad, de CompTIA</p><span class="ok"><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg><span data-i18n="certOk2">Certificada</span></span></div>
+          <div><h3>CompTIA Security+</h3><p class="issuer" data-i18n="cert2">Fundamentos de seguridad, de CompTIA</p><span class="ok wip"><svg class="ico" aria-hidden="true"><use href="#i-book"/></svg><span data-i18n="certOk2">En proceso</span></span></div>
         </article>
       </div>
     </div>
@@ -445,22 +446,22 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:.6rem
     pill:'Open to new opportunities', h1:'Defensive and offensive cybersecurity',
     role:'Aroa Solaz, SOC analyst and junior pentester based in Spain',
     lead:'I detect threats by analysing traffic and logs, and I test systems through authorised penetration testing. I document everything I learn in my labs.',
-    ctaLabs:'See my labs', ctaContact:'Get in touch', certified:'Certified in', badgeOk1:'Certified', badgeOk2:'Certified',
+    ctaLabs:'See my labs', ctaContact:'Get in touch', certified:'Certifications', badgeOk1:'Certified', badgeOk2:'In progress', secPlusWip:'· in progress',
     whatTitle:'What I do', whatIntro:'I work on security from both sides: protecting systems and putting them to the test.',
     defTitle:'Defence: Blue Team and SOC', defSub:'Detect, investigate and respond to threats.',
     def1:'Network traffic analysis with Wireshark', def2:'Threat detection and investigation', def3:'Log analysis and incident response', def4:'Linux and Windows system administration and hardening',
     atkTitle:'Offence: penetration testing', atkSub:'Finding the flaws before an attacker does.',
     atk1:'Network reconnaissance and enumeration with Nmap', atk2:'Exploitation and post-exploitation with Metasploit', atk3:'Web application penetration testing with Burp Suite (OWASP Top 10)', atk4:'Getting started in bug bounty on HackerOne',
     eduTitle:'Continuous learning', eduSub:'I learn every day and document it.',
-    edu1:'Higher Vocational Degree in Network Systems Administration (ASIR), in progress', edu2:'English with EF English, in progress', edu3:'Labs and writeups published on GitHub',
+    edu1:'Higher Vocational Degree in Network Systems Administration (ASIR), in progress', edu2:'English with EF English, B2 level (in progress)', edu3:'Labs and writeups published on GitHub',
     pathTitle:'Path', pathIntro:'Where I come from and where I am heading.',
     s1t:'ASIR degree', tagNow:'In progress', s1d:'Systems and network administration.',
     tagDone1:'Achieved', s2d:'Hands-on penetration testing certification by INE Security.',
-    tagDone2:'Achieved', s3d:'Internationally recognised security fundamentals.',
+    tagDone2:'In progress', s3d:'Internationally recognised security fundamentals.',
     s4t:'SOC analyst and junior pentester', tagNext:'Next goal', s4d:'My first role in a security team.',
     s5t:'Senior specialisation', tagGoal:'Goal', s5d:'Grow and specialise in the field.',
     certsTitle:'Certifications', certsIntro:'Hands-on certifications recognised in the industry.',
-    cert1:'Junior Penetration Tester, by INE Security', cert2:'Security fundamentals, by CompTIA', certOk1:'Certified', certOk2:'Certified',
+    cert1:'Junior Penetration Tester, by INE Security', cert2:'Security fundamentals, by CompTIA', certOk1:'Certified', certOk2:'In progress',
     labsTitle:'Labs', labsIntro:'Everything I practise is documented in my GitHub repository (written in Spanish).',
     lab1t:'My homelab', lab1d:'pfSense, Kali and Metasploitable2 on a segmented network',
     lab2t:'Writeups (in progress)', lab2d:'I publish my pentests and SOC cases as I complete them',
