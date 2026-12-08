@@ -62,20 +62,22 @@ img{display:block;max-width:100%}
 /* Inicio */
 .hero{position:relative;padding:5.5rem 0 5rem;overflow:hidden;background:linear-gradient(180deg,#F7F9FD 0%,#fff 100%)}
 .hero::before{content:"";position:absolute;inset:0;background-image:radial-gradient(rgba(29,78,216,.10) 1px,transparent 1px);background-size:22px 22px;mask-image:linear-gradient(180deg,#000 0%,transparent 75%);-webkit-mask-image:linear-gradient(180deg,#000 0%,transparent 75%);pointer-events:none}
-.hero .wrap{position:relative;display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:4rem;align-items:center}
+.hero .wrap{position:relative;display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,.9fr);gap:3.5rem;align-items:center}
 .pill{display:inline-flex;align-items:center;gap:.55rem;background:var(--green-tint);color:var(--green);font-weight:600;font-size:.88rem;padding:.4rem .9rem;border-radius:999px;margin-bottom:1.6rem}
 .dot{width:8px;height:8px;border-radius:50%;background:var(--green);position:relative}
 .dot::after{content:"";position:absolute;inset:-4px;border-radius:50%;border:2px solid var(--green);opacity:0;animation:ping 2.2s ease-out infinite}
 @keyframes ping{0%{transform:scale(.6);opacity:.7}100%{transform:scale(1.6);opacity:0}}
-.hero h1{font-size:clamp(2.6rem,5.6vw,4.4rem);font-weight:700;letter-spacing:-.025em;line-height:1.04;margin-bottom:1.1rem;max-width:14ch}
-.role{font-size:1.2rem;color:var(--ink);font-weight:500;margin:0 0 1rem}
+.hero h1{font-size:clamp(2.2rem,4.4vw,3.4rem);font-weight:700;letter-spacing:-.02em;line-height:1.08;margin-bottom:.4rem}
+.role{font-size:1.18rem;color:var(--primary);font-weight:600;margin:0 0 .35rem}
+.tagline{font-size:1rem;color:var(--muted);margin:0 0 1.3rem}
 .lead{font-size:1.12rem;color:var(--muted);max-width:34rem;margin:0 0 2.1rem}
 .actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-bottom:2.4rem}
 .trust{display:flex;flex-wrap:wrap;align-items:center;gap:.6rem 1rem;font-size:.92rem;color:var(--muted)}
 .trust b{display:inline-flex;align-items:center;gap:.4rem;color:var(--ink);font-weight:600;background:var(--bg);border:1px solid var(--line);padding:.3rem .7rem;border-radius:8px}
 .trust b .ico{width:16px;height:16px;color:var(--green)}
-.portrait{position:relative;justify-self:center;width:min(100%,380px)}
-.portrait::before{content:"";position:absolute;inset:8% -6% -6% 8%;background:var(--primary);border-radius:28px;transform:rotate(4deg)}
+.trust-logo{height:30px;width:auto;object-fit:contain}
+.portrait{position:relative;justify-self:center;width:min(100%,270px)}
+.portrait::before{content:"";position:absolute;inset:9% -5% -5% 9%;background:var(--primary);border-radius:24px;transform:none}
 .portrait img{position:relative;width:100%;aspect-ratio:1;object-fit:cover;border-radius:24px;box-shadow:0 24px 50px rgba(14,27,44,.18);background:var(--surface)}
 .badge{position:absolute;display:flex;align-items:center;gap:.7rem;background:var(--bg);border-radius:12px;padding:.7rem .95rem;box-shadow:0 12px 30px rgba(14,27,44,.16);font-size:.9rem;line-height:1.25;transition:transform .25s}
 .badge:hover{transform:translateY(-3px)}
@@ -213,16 +215,17 @@ h1,h2,h3{text-wrap:balance}
 .chips li{border-radius:999px}
 html{scrollbar-color:var(--primary) transparent}
 
-/* Trayectoria más sobria y ordenada */
-#trayectoria .timeline::after{display:none}
-#trayectoria .node{border-width:1px}
-#trayectoria .step.reached .node,
-#trayectoria .step.done.reached .node,
-#trayectoria .step.now.reached .node{background:var(--bg);border-color:var(--line);color:var(--muted)}
-#trayectoria .step{padding-bottom:1.5rem}
-#trayectoria .step-body{box-shadow:none}
-#trayectoria .step-body:hover{transform:none;box-shadow:none}
-#trayectoria .next .tag{border:0}
+/* Trayectoria (discreta) */
+.path{list-style:none;margin:0;padding:0;max-width:46rem;margin-left:5px;border-left:2px solid var(--line)}
+.path li{position:relative;padding:0 0 1.5rem 1.8rem}
+.path li:last-child{padding-bottom:0}
+.path li::before{content:"";position:absolute;left:-6px;top:.4rem;width:10px;height:10px;border-radius:50%;background:var(--line);box-shadow:0 0 0 3px var(--bg)}
+.path li.done::before{background:var(--muted)}
+.path li.now::before{background:var(--primary)}
+.path .pt{display:flex;flex-wrap:wrap;align-items:center;gap:.6rem;color:var(--ink);font-weight:600;font-size:1.02rem}
+.path .ps{font-size:.72rem;font-weight:600;text-transform:uppercase;letter-spacing:.04em;color:var(--muted)}
+.path li.now .ps{color:var(--primary)}
+.path .pn{margin:.15rem 0 0;color:var(--muted);font-size:.92rem;line-height:1.45}
 
 /* Laboratorios: desplegables */
 .lab-groups{display:grid;gap:1rem;margin-bottom:2rem}
@@ -322,9 +325,9 @@ html{scrollbar-color:var(--primary) transparent}
     <nav aria-label="Secciones" data-i18n-aria="navLabel">
       <ul class="menu" id="menu">
         <li><a href="#que-hago" data-i18n="navWhat">Qué hago</a></li>
-        <li><a href="#trayectoria" data-i18n="navPath">Trayectoria</a></li>
         <li><a href="#formacion" data-i18n="navForm">Formación</a></li>
         <li><a href="#laboratorios" data-i18n="navLabs">Laboratorios</a></li>
+        <li><a href="#trayectoria" data-i18n="navPath">Trayectoria</a></li>
         <li><a href="#etica" data-i18n="navEthics">Ética</a></li>
         <li><a href="#contacto" data-i18n="navContact">Contacto</a></li>
       </ul>
@@ -342,24 +345,23 @@ html{scrollbar-color:var(--primary) transparent}
   <div class="hero" id="inicio">
     <div class="wrap">
       <div>
-        <p class="pill reveal"><span class="dot" aria-hidden="true"></span><span data-i18n="pill">Disponible para nuevas oportunidades</span></p>
-        <h1 class="reveal" style="--d:.08s" data-i18n="h1">Ciberseguridad defensiva y ofensiva</h1>
-        <p class="role reveal" style="--d:.16s" data-i18n="role">Aroa Solaz, analista SOC y pentester junior en España</p>
-        <p class="lead reveal" style="--d:.22s" data-i18n="lead">Detecto amenazas analizando tráfico y logs, y pongo a prueba sistemas con pentesting autorizado. Documento todo lo que aprendo en mis laboratorios.</p>
-        <div class="actions reveal" style="--d:.28s">
+        <h1 class="reveal" data-i18n="h1">Aroa Solaz Sacristán</h1>
+        <p class="role reveal" style="--d:.08s" data-i18n="role">Analista SOC y pentester junior</p>
+        <p class="tagline reveal" style="--d:.14s" data-i18n="tagline">Ciberseguridad defensiva y ofensiva · España</p>
+        <p class="pill reveal" style="--d:.2s"><span class="dot" aria-hidden="true"></span><span data-i18n="pill">Disponible para nuevas oportunidades</span></p>
+        <p class="lead reveal" style="--d:.26s" data-i18n="lead">Detecto amenazas analizando tráfico y logs, y pongo a prueba sistemas con pentesting autorizado. Documento todo lo que aprendo en mis laboratorios.</p>
+        <div class="actions reveal" style="--d:.32s">
           <a class="btn btn-primary" href="#laboratorios"><span data-i18n="ctaLabs">Ver mis laboratorios</span><svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></a>
           <a class="btn btn-ghost" href="#contacto" data-i18n="ctaContact">Contactar</a>
         </div>
-        <div class="trust reveal" style="--d:.34s">
+        <div class="trust reveal" style="--d:.38s">
           <span data-i18n="certified">Certificaciones</span>
-          <b><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg>eJPTv2</b>
-          <b>CompTIA Security+ <span data-i18n="secPlusWip">· en proceso</span></b>
+          <img class="trust-logo" src="img/cert-ejpt.png" alt="eJPTv2" width="23" height="30">
+          <img class="trust-logo" src="img/cert-securityplus.png" alt="CompTIA Security+" width="30" height="30">
         </div>
       </div>
-      <div class="portrait reveal" style="--d:.2s">
-        <img src="https://github.com/aroasacriswork-boop.png?size=460" alt="Foto de Aroa Solaz" data-i18n-alt="photoAlt" width="380" height="380">
-        <div class="badge b1"><span class="tick"><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg></span><span><strong>eJPTv2</strong><span data-i18n="badgeOk1">Certificada</span></span></div>
-        <div class="badge b2"><span class="tick"><svg class="ico" aria-hidden="true"><use href="#i-book"/></svg></span><span><strong>Security+</strong><span data-i18n="badgeOk2">En proceso</span></span></div>
+      <div class="portrait reveal" style="--d:.12s">
+        <img src="https://github.com/aroasacriswork-boop.png?size=460" alt="Foto de Aroa Solaz Sacristán" data-i18n-alt="photoAlt" width="270" height="270">
       </div>
     </div>
   </div>
@@ -396,23 +398,6 @@ html{scrollbar-color:var(--primary) transparent}
           <ul class="chips" aria-label="Herramientas" data-i18n-aria="toolsLabel2"><li>Kali Linux</li><li>Nmap</li><li>Burp Suite</li><li>Metasploit</li></ul>
         </article>
       </div>
-    </div>
-  </section>
-
-  <section id="trayectoria" class="alt">
-    <div class="wrap split">
-      <div class="head reveal">
-        <h2 data-i18n="pathTitle">Trayectoria</h2>
-        <p data-i18n="pathIntro">De dónde vengo y hacia dónde voy.</p>
-        <ul class="legend" aria-label="Leyenda" data-i18n-aria="legendLabel"><li class="done"><span class="tag" data-i18n="lgDone">Conseguida</span></li><li class="now"><span class="tag" data-i18n="lgNow">En curso</span></li><li class="next"><span class="tag" data-i18n="lgNext">Objetivo</span></li></ul>
-      </div>
-      <ol class="timeline" id="timeline">
-        <li class="step now reveal"><span class="node"><svg class="ico" aria-hidden="true"><use href="#i-net"/></svg></span><div class="step-body"><div class="step-top"><h3 data-i18n="s1t">CFGS ASIR</h3><span class="tag" data-i18n="tagNow">En curso</span></div><p data-i18n="s1d">Administración de sistemas y redes.</p></div></li>
-        <li class="step done reveal"><span class="node"><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg></span><div class="step-body"><div class="step-top"><h3>eJPTv2</h3><span class="tag" data-i18n="tagDone1">Conseguida</span></div><p data-i18n="s2d">Certificación práctica de pentesting de INE Security.</p></div></li>
-        <li class="step now reveal"><span class="node"><svg class="ico" aria-hidden="true"><use href="#i-book"/></svg></span><div class="step-body"><div class="step-top"><h3>CompTIA Security+</h3><span class="tag" data-i18n="tagDone2">En proceso</span></div><p data-i18n="s3d">Fundamentos de seguridad reconocidos internacionalmente.</p></div></li>
-        <li class="step next reveal"><span class="node"><svg class="ico" aria-hidden="true"><use href="#i-flag"/></svg></span><div class="step-body"><div class="step-top"><h3 data-i18n="s4t">Analista SOC y pentester junior</h3><span class="tag" data-i18n="tagNext">Próximo objetivo</span></div><p data-i18n="s4d">Mi primer puesto en un equipo de seguridad.</p></div></li>
-        <li class="step next reveal"><span class="node"><svg class="ico" aria-hidden="true"><use href="#i-star"/></svg></span><div class="step-body"><div class="step-top"><h3 data-i18n="s5t">Especialización senior</h3><span class="tag" data-i18n="tagGoal">Objetivo</span></div><p data-i18n="s5d">Crecer y especializarme en el sector.</p></div></li>
-      </ol>
     </div>
   </section>
 
@@ -481,6 +466,22 @@ html{scrollbar-color:var(--primary) transparent}
     </div>
   </section>
 
+  <section id="trayectoria">
+    <div class="wrap">
+      <div class="head reveal">
+        <h2 data-i18n="pathTitle">Trayectoria</h2>
+        <p data-i18n="pathIntro">De dónde vengo y hacia dónde voy.</p>
+      </div>
+      <ol class="path">
+        <li class="now reveal"><div class="pt"><span data-i18n="s1t">CFGS ASIR</span><span class="ps" data-i18n="tagNow">En curso</span></div><p class="pn" data-i18n="s1d">Administración de sistemas y redes.</p></li>
+        <li class="done reveal"><div class="pt"><span>eJPTv2</span><span class="ps" data-i18n="tagDone1">Conseguida</span></div><p class="pn" data-i18n="s2d">Certificación práctica de pentesting de INE Security.</p></li>
+        <li class="now reveal"><div class="pt"><span>CompTIA Security+</span><span class="ps" data-i18n="tagDone2">En proceso</span></div><p class="pn" data-i18n="s3d">Fundamentos de seguridad reconocidos internacionalmente.</p></li>
+        <li class="reveal"><div class="pt"><span data-i18n="s4t">Analista SOC y pentester junior</span><span class="ps" data-i18n="tagNext">Próximo objetivo</span></div><p class="pn" data-i18n="s4d">Mi primer puesto en un equipo de seguridad.</p></li>
+        <li class="reveal"><div class="pt"><span data-i18n="s5t">Especialización senior</span><span class="ps" data-i18n="tagGoal">Objetivo</span></div><p class="pn" data-i18n="s5d">Crecer y especializarme en el sector.</p></li>
+      </ol>
+    </div>
+  </section>
+
   <section id="etica">
     <div class="wrap">
       <div class="head reveal">
@@ -530,8 +531,8 @@ html{scrollbar-color:var(--primary) transparent}
   // Textos en inglés (el español está en el propio HTML)
   var EN = {
     skip:'Skip to content', navWhat:'What I do', navPath:'Path', navForm:'Education', navLabs:'Labs', navEthics:'Ethics', navContact:'Contact', navCta:'Get in touch',
-    pill:'Open to new opportunities', h1:'Defensive and offensive cybersecurity',
-    role:'Aroa Solaz, SOC analyst and junior pentester based in Spain',
+    pill:'Open to new opportunities', h1:'Aroa Solaz Sacristán',
+    role:'SOC analyst and junior pentester', tagline:'Defensive and offensive cybersecurity · Spain',
     lead:'I detect threats by analysing traffic and logs, and I test systems through authorised penetration testing. I document everything I learn in my labs.',
     ctaLabs:'See my labs', ctaContact:'Get in touch', certified:'Certifications', badgeOk1:'Certified', badgeOk2:'In progress', secPlusWip:'· in progress',
     whatTitle:'What I do', whatIntro:'I work on security from both sides: protecting systems and putting them to the test.',
@@ -569,7 +570,7 @@ html{scrollbar-color:var(--primary) transparent}
     contactTitle:'Let’s talk', contactIntro:'I am open to opportunities as a SOC analyst or junior pentester. Write to me and I will get back to you as soon as possible.',
     emailLabel:'Email', footer:'Published on GitHub Pages', lgDone:'Achieved', lgNow:'In progress', lgNext:'Goal'
   };
-  var EN_ATTR = { brandLabel:'Aroa Solaz, back to top', navLabel:'Sections', photoAlt:'Photo of Aroa Solaz', toolsLabel:'Tools', toolsLabel2:'Tools', toolsLabel3:'Tools', legendLabel:'Legend' };
+  var EN_ATTR = { brandLabel:'Aroa Solaz, back to top', navLabel:'Sections', photoAlt:'Photo of Aroa Solaz Sacristán', toolsLabel:'Tools', toolsLabel2:'Tools', toolsLabel3:'Tools', legendLabel:'Legend' };
   var UI = {
     es:{ title:'Aroa Solaz | Analista SOC y pentester junior', desc:'Porfolio de Aroa Solaz, analista SOC y pentester junior en España. eJPTv2 y CompTIA Security+.', menu:'Menú', close:'Cerrar', copy:'Copiar email', copied:'Email copiado', copyFail:'No se pudo copiar. Selecciona el email y cópialo a mano.' },
     en:{ title:'Aroa Solaz | SOC analyst and junior pentester', desc:'Portfolio of Aroa Solaz, SOC analyst and junior pentester based in Spain. eJPTv2 and CompTIA Security+.', menu:'Menu', close:'Close', copy:'Copy email', copied:'Email copied', copyFail:'Could not copy. Select the email and copy it manually.' }
@@ -629,21 +630,11 @@ html{scrollbar-color:var(--primary) transparent}
     reveals.forEach(function(r){ ro.observe(r); });
   }
 
-  // Cabecera con sombra al bajar y línea de la trayectoria que avanza
+  // Cabecera con sombra al bajar
   var top = document.querySelector('.top');
-  var tl = document.getElementById('timeline');
-  var steps = [].slice.call(tl.querySelectorAll('.step'));
   var ticking = false;
   function onScroll(){
     top.classList.toggle('scrolled', window.scrollY > 8);
-    var r = tl.getBoundingClientRect();
-    var mid = window.innerHeight * 0.6;
-    var p = reduce ? 1 : Math.max(0, Math.min(1, (mid - r.top) / r.height));
-    tl.style.setProperty('--p', p);
-    steps.forEach(function(s){
-      var n = s.querySelector('.node').getBoundingClientRect();
-      s.classList.toggle('reached', reduce || n.top + n.height / 2 < mid);
-    });
     ticking = false;
   }
   window.addEventListener('scroll', function(){ if (!ticking) { ticking = true; requestAnimationFrame(onScroll); } }, {passive:true});
