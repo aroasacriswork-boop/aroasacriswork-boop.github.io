@@ -229,6 +229,13 @@ html{scrollbar-color:var(--primary) transparent}
 .path li.now .ps{color:var(--primary)}
 .path .pn{margin:.15rem 0 0;color:var(--muted);font-size:.92rem;line-height:1.45}
 
+/* Herramientas */
+.toolcats{display:grid;gap:1.7rem}
+.toolcat h3{font-size:.82rem;color:var(--muted);font-weight:700;margin:0 0 .75rem;text-transform:uppercase;letter-spacing:.05em}
+.toolset{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:.6rem}
+.tool{display:inline-flex;align-items:center;gap:.5rem;background:var(--bg);border:1px solid var(--line);border-radius:999px;padding:.42rem .95rem;font-size:.92rem;font-weight:600;color:var(--ink-2);box-shadow:var(--shadow)}
+.tool .tool-ic{height:20px;width:auto;object-fit:contain;display:block}
+
 /* Laboratorios: desplegables */
 .lab-groups{display:grid;gap:1rem;margin-bottom:2rem}
 .lab-group{background:var(--bg);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);overflow:hidden}
@@ -327,6 +334,7 @@ html{scrollbar-color:var(--primary) transparent}
     <nav aria-label="Secciones" data-i18n-aria="navLabel">
       <ul class="menu" id="menu">
         <li><a href="#que-hago" data-i18n="navWhat">Qué hago</a></li>
+        <li><a href="#herramientas" data-i18n="navTools">Herramientas</a></li>
         <li><a href="#formacion" data-i18n="navForm">Formación</a></li>
         <li><a href="#laboratorios" data-i18n="navLabs">Laboratorios</a></li>
         <li><a href="#trayectoria" data-i18n="navPath">Trayectoria</a></li>
@@ -385,12 +393,6 @@ html{scrollbar-color:var(--primary) transparent}
             <li data-i18n="def3">Análisis de logs y respuesta a incidentes</li>
             <li data-i18n="def4">Administración y bastionado de sistemas Linux y Windows</li>
           </ul>
-          <ul class="logos" aria-label="Herramientas" data-i18n-aria="toolsLabel">
-            <li><img class="tool-logo" src="img/tools/wireshark.png" alt="Wireshark" title="Wireshark" loading="lazy"></li>
-            <li><img class="tool-logo" src="img/tools/linux.png" alt="Linux" title="Linux" loading="lazy"></li>
-            <li><img class="tool-logo" src="img/tools/windows.png" alt="Windows" title="Windows" loading="lazy"></li>
-            <li><img class="tool-logo" src="img/tools/bash.png" alt="Bash" title="Bash" loading="lazy"></li>
-          </ul>
         </article>
         <article class="card c-atk reveal" style="--d:.1s">
           <div class="icon"><svg class="ico" aria-hidden="true"><use href="#i-target"/></svg></div>
@@ -402,13 +404,73 @@ html{scrollbar-color:var(--primary) transparent}
             <li data-i18n="atk3">Pentesting de aplicaciones web con Burp Suite (OWASP Top 10)</li>
             <li data-i18n="atk4">Iniciándome en bug bounty en HackerOne</li>
           </ul>
-          <ul class="logos" aria-label="Herramientas" data-i18n-aria="toolsLabel2">
-            <li><img class="tool-logo" src="img/tools/kali.png" alt="Kali Linux" title="Kali Linux" loading="lazy"></li>
-            <li><img class="tool-logo" src="img/tools/nmap.png" alt="Nmap" title="Nmap" loading="lazy"></li>
-            <li><img class="tool-logo" src="img/tools/burpsuite.png" alt="Burp Suite" title="Burp Suite" loading="lazy"></li>
-            <li><img class="tool-logo" src="img/tools/metasploit.png" alt="Metasploit" title="Metasploit" loading="lazy"></li>
-          </ul>
         </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="herramientas" class="alt">
+    <div class="wrap">
+      <div class="head reveal">
+        <h2 data-i18n="toolsTitle">Herramientas</h2>
+        <p data-i18n="toolsIntro">El conjunto de herramientas que uso en mis laboratorios, organizado por área.</p>
+      </div>
+      <div class="toolcats">
+        <div class="toolcat reveal">
+          <h3 data-i18n="tcNet">Red y tráfico</h3>
+          <ul class="toolset">
+            <li class="tool"><img class="tool-ic" src="img/tools/wireshark.png" alt="" aria-hidden="true">Wireshark</li>
+            <li class="tool"><img class="tool-ic" src="img/tools/nmap.png" alt="" aria-hidden="true">Nmap</li>
+          </ul>
+        </div>
+        <div class="toolcat reveal" style="--d:.06s">
+          <h3 data-i18n="tcWeb">Explotación web</h3>
+          <ul class="toolset">
+            <li class="tool"><img class="tool-ic" src="img/tools/burpsuite.png" alt="" aria-hidden="true">Burp Suite</li>
+            <li class="tool">Nikto</li>
+            <li class="tool">WhatWeb</li>
+            <li class="tool">Gobuster</li>
+            <li class="tool">ffuf</li>
+          </ul>
+        </div>
+        <div class="toolcat reveal" style="--d:.12s">
+          <h3 data-i18n="tcExp">Explotación y post-explotación</h3>
+          <ul class="toolset">
+            <li class="tool"><img class="tool-ic" src="img/tools/metasploit.png" alt="" aria-hidden="true">Metasploit</li>
+            <li class="tool">netcat</li>
+          </ul>
+        </div>
+        <div class="toolcat reveal" style="--d:.18s">
+          <h3 data-i18n="tcAd">Active Directory</h3>
+          <ul class="toolset">
+            <li class="tool">NetExec</li>
+            <li class="tool">Impacket</li>
+          </ul>
+        </div>
+        <div class="toolcat reveal" style="--d:.24s">
+          <h3 data-i18n="tcCrack">Cracking de contraseñas</h3>
+          <ul class="toolset">
+            <li class="tool">John the Ripper</li>
+            <li class="tool">Hydra</li>
+          </ul>
+        </div>
+        <div class="toolcat reveal" style="--d:.3s">
+          <h3 data-i18n="tcVuln">Análisis de vulnerabilidades</h3>
+          <ul class="toolset">
+            <li class="tool">OpenVAS / Greenbone</li>
+          </ul>
+        </div>
+        <div class="toolcat reveal" style="--d:.36s">
+          <h3 data-i18n="tcSys">Sistemas y entorno</h3>
+          <ul class="toolset">
+            <li class="tool"><img class="tool-ic" src="img/tools/kali.png" alt="" aria-hidden="true">Kali Linux</li>
+            <li class="tool"><img class="tool-ic" src="img/tools/linux.png" alt="" aria-hidden="true">Linux</li>
+            <li class="tool"><img class="tool-ic" src="img/tools/windows.png" alt="" aria-hidden="true">Windows</li>
+            <li class="tool"><img class="tool-ic" src="img/tools/bash.png" alt="" aria-hidden="true">Bash</li>
+            <li class="tool">VirtualBox</li>
+            <li class="tool">pfSense</li>
+          </ul>
+        </div>
       </div>
     </div>
   </section>
@@ -542,7 +604,7 @@ html{scrollbar-color:var(--primary) transparent}
 
   // Textos en inglés (el español está en el propio HTML)
   var EN = {
-    skip:'Skip to content', navWhat:'What I do', navPath:'Path', navForm:'Education', navLabs:'Labs', navEthics:'Ethics', navContact:'Contact', navCta:'Get in touch',
+    skip:'Skip to content', navWhat:'What I do', navTools:'Tools', navPath:'Path', navForm:'Education', navLabs:'Labs', navEthics:'Ethics', navContact:'Contact', navCta:'Get in touch',
     pill:'Open to new opportunities', h1:'Aroa Solaz Sacristán',
     role:'SOC analyst and junior pentester', tagline:'Defensive and offensive cybersecurity',
     lead:'I analyse network traffic and logs to detect threats, and I assess system security through authorised penetration testing. I document each lab in full, from methodology to remediation.',
@@ -573,6 +635,8 @@ html{scrollbar-color:var(--primary) transparent}
     lab4t:'DC-1 (VulnHub)', lab4d:'Blind web pentest to root: Drupalgeddon2, SQL injection, SUID on find and SSH brute force',
     lab5t:'RootMe (TryHackMe)', lab5d:'Web room to root: file upload bypass to a webshell and SUID-on-python privilege escalation',
     repoBtn:'See the full repository',
+    toolsTitle:'Tools', toolsIntro:'The toolkit I use in my labs, organised by area.',
+    tcNet:'Network & traffic', tcWeb:'Web exploitation', tcExp:'Exploitation & post-exploitation', tcAd:'Active Directory', tcCrack:'Password cracking', tcVuln:'Vulnerability assessment', tcSys:'Systems & environment',
     ethTitle:'Professional ethics', ethIntro:'My work follows the principles of ethical hacking.',
     e1t:'Authorised testing only', e1d:'I only test my own systems or those I have explicit permission and a defined scope for.',
     e2t:'Controlled labs', e2d:'Everything I publish was done in my own labs or on platforms that allow it.',
