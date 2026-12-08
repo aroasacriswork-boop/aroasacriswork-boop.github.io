@@ -94,7 +94,7 @@ section{padding:6rem 0}
 .head p{margin:0;color:var(--muted);font-size:1.1rem}
 
 /* Qué hago */
-.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem}
+.cards{display:grid;grid-template-columns:repeat(2,1fr);gap:1.5rem}
 .card{background:var(--bg);border:1px solid var(--line);border-radius:var(--radius);padding:2rem 1.8rem;box-shadow:var(--shadow);transition:transform .25s,box-shadow .25s,border-color .25s;display:flex;flex-direction:column}
 .card:hover{transform:translateY(-6px);box-shadow:var(--shadow-up);border-color:#C7D6FB}
 .card .icon{width:52px;height:52px;border-radius:12px;display:grid;place-items:center;margin-bottom:1.4rem}
@@ -240,6 +240,15 @@ html{scrollbar-color:var(--primary) transparent}
 
 .cert-logo{flex:none;height:76px;width:auto;object-fit:contain}
 
+.edu{list-style:none;margin:0;padding:1.3rem 1.4rem;display:grid;gap:1rem}
+.edu-item{display:flex;align-items:center;gap:1rem}
+.edu-item .icon{flex:none;width:44px;height:44px;border-radius:11px;background:var(--primary-tint);color:var(--primary);display:grid;place-items:center}
+.edu-item .icon .ico{width:22px;height:22px}
+.edu-item h3{font-size:1.05rem;margin-bottom:.1rem}
+.edu-item p{margin:0;color:var(--muted);font-size:.92rem;line-height:1.4}
+.edu-item .st{margin-left:auto;flex:none;font-size:.75rem;font-weight:600;padding:.22rem .6rem;border-radius:999px;background:var(--surface);color:var(--muted)}
+.edu-item .st.now{background:var(--primary-tint);color:var(--primary)}
+
 /* Animaciones al bajar */
 .js .reveal{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .7s ease;transition-delay:var(--d,0s)}
 .js .reveal.in{opacity:1;transform:none}
@@ -314,6 +323,7 @@ html{scrollbar-color:var(--primary) transparent}
       <ul class="menu" id="menu">
         <li><a href="#que-hago" data-i18n="navWhat">Qué hago</a></li>
         <li><a href="#trayectoria" data-i18n="navPath">Trayectoria</a></li>
+        <li><a href="#formacion" data-i18n="navForm">Formación</a></li>
         <li><a href="#laboratorios" data-i18n="navLabs">Laboratorios</a></li>
         <li><a href="#etica" data-i18n="navEthics">Ética</a></li>
         <li><a href="#contacto" data-i18n="navContact">Contacto</a></li>
@@ -385,17 +395,6 @@ html{scrollbar-color:var(--primary) transparent}
           </ul>
           <ul class="chips" aria-label="Herramientas" data-i18n-aria="toolsLabel2"><li>Kali Linux</li><li>Nmap</li><li>Burp Suite</li><li>Metasploit</li></ul>
         </article>
-        <article class="card c-edu reveal" style="--d:.2s">
-          <div class="icon"><svg class="ico" aria-hidden="true"><use href="#i-book"/></svg></div>
-          <h3 data-i18n="eduTitle">Formación continua</h3>
-          <p class="sub" data-i18n="eduSub">Aprendo cada día y lo documento.</p>
-          <ul class="ticks">
-            <li data-i18n="edu1">CFGS en Administración de Sistemas Informáticos en Red (ASIR), en curso</li>
-            <li data-i18n="edu2">Inglés con EF English, nivel B2 (en proceso)</li>
-            <li data-i18n="edu3">Laboratorios y writeups publicados en GitHub</li>
-          </ul>
-          <ul class="chips" aria-label="Herramientas" data-i18n-aria="toolsLabel3"><li>Git</li><li>GitHub</li></ul>
-        </article>
       </div>
     </div>
   </section>
@@ -432,6 +431,25 @@ html{scrollbar-color:var(--primary) transparent}
           <img class="cert-logo" src="img/cert-securityplus.png" alt="Logo CompTIA Security+" width="76" height="76" loading="lazy">
           <div><h3>CompTIA Security+</h3><p class="issuer" data-i18n="cert2">Fundamentos de seguridad, de CompTIA</p><span class="ok wip"><svg class="ico" aria-hidden="true"><use href="#i-book"/></svg><span data-i18n="certOk2">En proceso</span></span></div>
         </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="formacion">
+    <div class="wrap">
+      <div class="head reveal">
+        <h2 data-i18n="formTitle">Formación</h2>
+        <p data-i18n="formIntro">Mi formación reglada y el aprendizaje que mantengo al día.</p>
+      </div>
+      <div class="lab-groups">
+        <details class="lab-group" open>
+          <summary><span class="lg-title" data-i18n="formGroup">Mi formación</span><span class="lg-count">3</span><svg class="ico chev" aria-hidden="true"><use href="#i-chevron"/></svg></summary>
+          <ul class="edu">
+            <li class="edu-item"><span class="icon"><svg class="ico" aria-hidden="true"><use href="#i-book"/></svg></span><div><h3 data-i18n="edu1t">CFGS ASIR</h3><p data-i18n="edu1d">Administración de Sistemas Informáticos en Red</p></div><span class="st now" data-i18n="edu1s">En curso</span></li>
+            <li class="edu-item"><span class="icon"><svg class="ico" aria-hidden="true"><use href="#i-web"/></svg></span><div><h3 data-i18n="edu2t">Inglés B2</h3><p data-i18n="edu2d">EF English, nivel B2</p></div><span class="st now" data-i18n="edu2s">En proceso</span></li>
+            <li class="edu-item"><span class="icon"><svg class="ico" aria-hidden="true"><use href="#i-flask"/></svg></span><div><h3 data-i18n="edu3t">Laboratorios y writeups</h3><p data-i18n="edu3d">Práctica documentada en mi GitHub</p></div><span class="st" data-i18n="edu3s">Continuo</span></li>
+          </ul>
+        </details>
       </div>
     </div>
   </section>
@@ -511,7 +529,7 @@ html{scrollbar-color:var(--primary) transparent}
 
   // Textos en inglés (el español está en el propio HTML)
   var EN = {
-    skip:'Skip to content', navWhat:'What I do', navPath:'Path', navLabs:'Labs', navEthics:'Ethics', navContact:'Contact', navCta:'Get in touch',
+    skip:'Skip to content', navWhat:'What I do', navPath:'Path', navForm:'Education', navLabs:'Labs', navEthics:'Ethics', navContact:'Contact', navCta:'Get in touch',
     pill:'Open to new opportunities', h1:'Defensive and offensive cybersecurity',
     role:'Aroa Solaz, SOC analyst and junior pentester based in Spain',
     lead:'I detect threats by analysing traffic and logs, and I test systems through authorised penetration testing. I document everything I learn in my labs.',
@@ -521,8 +539,11 @@ html{scrollbar-color:var(--primary) transparent}
     def1:'Network traffic analysis with Wireshark', def2:'Threat detection and investigation', def3:'Log analysis and incident response', def4:'Linux and Windows system administration and hardening',
     atkTitle:'Offence: penetration testing', atkSub:'Finding the flaws before an attacker does.',
     atk1:'Network reconnaissance and enumeration with Nmap', atk2:'Exploitation and post-exploitation with Metasploit', atk3:'Web application penetration testing with Burp Suite (OWASP Top 10)', atk4:'Getting started in bug bounty on HackerOne',
-    eduTitle:'Continuous learning', eduSub:'I learn every day and document it.',
-    edu1:'Higher Vocational Degree in Network Systems Administration (ASIR), in progress', edu2:'English with EF English, B2 level (in progress)', edu3:'Labs and writeups published on GitHub',
+    formTitle:'Education', formIntro:'My formal education and the learning I keep up to date.',
+    formGroup:'My education',
+    edu1t:'ASIR (vocational degree)', edu1d:'Network Systems Administration', edu1s:'In progress',
+    edu2t:'English B2', edu2d:'EF English, B2 level', edu2s:'In progress',
+    edu3t:'Labs and writeups', edu3d:'Documented practice on my GitHub', edu3s:'Ongoing',
     pathTitle:'Path', pathIntro:'Where I come from and where I am heading.',
     s1t:'ASIR degree', tagNow:'In progress', s1d:'Systems and network administration.',
     tagDone1:'Achieved', s2d:'Hands-on penetration testing certification by INE Security.',
