@@ -113,6 +113,8 @@ section{padding:6rem 0}
 .c-edu .ticks li::before{background-color:var(--amber-tint);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23B45309' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 12.5l4 4 8-9'/%3E%3C/svg%3E")}
 .chips{list-style:none;margin:auto 0 0;padding:1.2rem 0 0;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;gap:.45rem}
 .chips li{font-size:.82rem;font-weight:600;color:var(--ink-2);background:var(--surface);border:1px solid var(--line);padding:.25rem .6rem;border-radius:6px}
+.logos{list-style:none;margin:auto 0 0;padding:1.2rem 0 0;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;align-items:center;gap:1.1rem}
+.tool-logo{height:30px;width:auto;object-fit:contain;display:block}
 
 /* Trayectoria */
 .split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.7fr);gap:4rem;align-items:start}
@@ -383,7 +385,12 @@ html{scrollbar-color:var(--primary) transparent}
             <li data-i18n="def3">Análisis de logs y respuesta a incidentes</li>
             <li data-i18n="def4">Administración y bastionado de sistemas Linux y Windows</li>
           </ul>
-          <ul class="chips" aria-label="Herramientas" data-i18n-aria="toolsLabel"><li>Wireshark</li><li>Linux</li><li>Windows</li><li>Bash</li></ul>
+          <ul class="logos" aria-label="Herramientas" data-i18n-aria="toolsLabel">
+            <li><img class="tool-logo" src="img/tools/wireshark.png" alt="Wireshark" title="Wireshark" loading="lazy"></li>
+            <li><img class="tool-logo" src="img/tools/linux.png" alt="Linux" title="Linux" loading="lazy"></li>
+            <li><img class="tool-logo" src="img/tools/windows.png" alt="Windows" title="Windows" loading="lazy"></li>
+            <li><img class="tool-logo" src="img/tools/bash.png" alt="Bash" title="Bash" loading="lazy"></li>
+          </ul>
         </article>
         <article class="card c-atk reveal" style="--d:.1s">
           <div class="icon"><svg class="ico" aria-hidden="true"><use href="#i-target"/></svg></div>
@@ -395,7 +402,12 @@ html{scrollbar-color:var(--primary) transparent}
             <li data-i18n="atk3">Pentesting de aplicaciones web con Burp Suite (OWASP Top 10)</li>
             <li data-i18n="atk4">Iniciándome en bug bounty en HackerOne</li>
           </ul>
-          <ul class="chips" aria-label="Herramientas" data-i18n-aria="toolsLabel2"><li>Kali Linux</li><li>Nmap</li><li>Burp Suite</li><li>Metasploit</li></ul>
+          <ul class="logos" aria-label="Herramientas" data-i18n-aria="toolsLabel2">
+            <li><img class="tool-logo" src="img/tools/kali.png" alt="Kali Linux" title="Kali Linux" loading="lazy"></li>
+            <li><img class="tool-logo" src="img/tools/nmap.png" alt="Nmap" title="Nmap" loading="lazy"></li>
+            <li><img class="tool-logo" src="img/tools/burpsuite.png" alt="Burp Suite" title="Burp Suite" loading="lazy"></li>
+            <li><img class="tool-logo" src="img/tools/metasploit.png" alt="Metasploit" title="Metasploit" loading="lazy"></li>
+          </ul>
         </article>
       </div>
     </div>
