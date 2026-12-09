@@ -216,16 +216,25 @@ h1,h2,h3{text-wrap:balance}
 html{scrollbar-color:var(--primary) transparent}
 
 /* Trayectoria (discreta) */
-.path{list-style:none;margin:0;padding:0;max-width:46rem;margin-left:5px;border-left:2px solid var(--line)}
-.path li{position:relative;padding:0 0 1.5rem 1.8rem}
-.path li:last-child{padding-bottom:0}
-.path li::before{content:"";position:absolute;left:-6px;top:.4rem;width:10px;height:10px;border-radius:50%;background:var(--line);box-shadow:0 0 0 3px var(--bg)}
-.path li.done::before{background:var(--muted)}
-.path li.now::before{background:var(--primary)}
-.path .pt{display:flex;flex-wrap:wrap;align-items:center;gap:.6rem;color:var(--ink);font-weight:600;font-size:1.02rem}
-.path .ps{font-size:.72rem;font-weight:600;text-transform:uppercase;letter-spacing:.04em;color:var(--muted)}
+.path{list-style:none;margin:0;padding:1.8rem 0 0;display:flex;gap:0}
+.path li{flex:1;position:relative;padding:1.4rem 1rem 0;text-align:center}
+.path li::after{content:"";position:absolute;top:-.55rem;left:50%;width:100%;height:2px;background:var(--line);z-index:0}
+.path li:last-child::after{display:none}
+.path li::before{content:"";position:absolute;top:-1.05rem;left:50%;transform:translateX(-50%);width:16px;height:16px;border-radius:50%;background:var(--bg);border:2px solid var(--line);z-index:1}
+.path li.now::before{background:var(--primary);border-color:var(--primary)}
+.path li.done::before{background:var(--accent-2);border-color:var(--accent-2)}
+.path .pt{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:.4rem;color:var(--ink);font-weight:700;font-size:.98rem}
+.path .ps{font-size:.68rem;font-weight:700;text-transform:uppercase;letter-spacing:.04em;color:var(--muted)}
 .path li.now .ps{color:var(--primary)}
-.path .pn{margin:.15rem 0 0;color:var(--muted);font-size:.92rem;line-height:1.45}
+.path li.done .ps{color:var(--accent-2)}
+.path .pn{margin:.3rem 0 0;color:var(--muted);font-size:.86rem;line-height:1.45}
+@media(max-width:620px){
+ .path{flex-direction:column;padding:0;margin-left:5px;border-left:2px solid var(--line)}
+ .path li{text-align:left;padding:0 0 1.4rem 1.8rem}
+ .path li::after{display:none}
+ .path li::before{top:.25rem;left:-9px;transform:none}
+ .path .pt{justify-content:flex-start}
+}
 
 /* Herramientas */
 .toolcats{display:grid;gap:1.7rem}
@@ -555,7 +564,6 @@ html{scrollbar-color:var(--primary) transparent}
         <li class="done reveal"><div class="pt"><span>eJPTv2</span><span class="ps" data-i18n="tagDone1">Conseguida</span></div><p class="pn" data-i18n="s2d">Certificación práctica de pentesting de INE Security.</p></li>
         <li class="now reveal"><div class="pt"><span>CompTIA Security+</span><span class="ps" data-i18n="tagDone2">En proceso</span></div><p class="pn" data-i18n="s3d">Fundamentos de seguridad reconocidos internacionalmente.</p></li>
         <li class="reveal"><div class="pt"><span data-i18n="s4t">Analista SOC y pentester junior</span><span class="ps" data-i18n="tagNext">Próximo objetivo</span></div><p class="pn" data-i18n="s4d">Mi primer puesto en un equipo de seguridad.</p></li>
-        <li class="reveal"><div class="pt"><span data-i18n="s5t">Especialización senior</span><span class="ps" data-i18n="tagGoal">Objetivo</span></div><p class="pn" data-i18n="s5d">Crecer y especializarme en el sector.</p></li>
       </ol>
     </div>
   </section>
