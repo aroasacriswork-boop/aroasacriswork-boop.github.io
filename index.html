@@ -188,8 +188,9 @@ section{padding:6rem 0}
 .ethics{display:grid;grid-template-columns:repeat(6,1fr);gap:1.5rem;list-style:none;margin:0;padding:0}
 .ethics li{grid-column:span 2}
 .ethics li:nth-child(n+4){grid-column:span 3}
-.ethics li{padding:1.6rem;border-radius:var(--radius);background:var(--bg);border:1px solid var(--line)}
-.ethics .icon{width:42px;height:42px;border-radius:10px;background:var(--primary-tint);color:var(--primary);display:grid;place-items:center;margin-bottom:1rem}
+.ethics li{padding:1.6rem;border-radius:var(--radius);background:var(--bg);border:1px solid var(--line);transition:transform .2s,box-shadow .2s}
+.ethics li:hover{transform:translateY(-4px);box-shadow:0 14px 30px rgba(14,27,44,.1)}
+.ethics .icon{width:46px;height:46px;border-radius:50%;background:var(--lima-tint);color:var(--accent-2);display:grid;place-items:center;margin-bottom:1rem}
 .ethics h3{font-size:1.08rem;margin-bottom:.35rem}
 .ethics p{margin:0;color:var(--muted);font-size:.96rem;line-height:1.5}
 
@@ -216,7 +217,7 @@ footer{border-top:1px solid var(--line);padding:1.8rem 0;color:var(--muted);font
 footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:.6rem}
 
 /* ====== Pulido estético ====== */
-:root{--accent:#84CC16;--accent-2:#4D7C0F}
+:root{--accent:#84CC16;--accent-2:#4D7C0F;--lima-tint:#ECFCCB}
 h1,h2,h3{text-wrap:balance}
 .lead,.head p,.card .sub,.ticks li,.step p,.cert .issuer,.ethics p,.lab p{text-wrap:pretty}
 
