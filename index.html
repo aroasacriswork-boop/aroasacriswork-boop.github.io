@@ -97,19 +97,18 @@ section{padding:6rem 0}
 .head p{margin:0;color:var(--muted);font-size:1.1rem}
 
 /* Qué hago */
-.cards{display:grid;grid-template-columns:repeat(2,1fr);gap:1.5rem}
-.card{background:var(--bg);border:1px solid var(--line);border-radius:var(--radius);padding:2rem 1.8rem;box-shadow:var(--shadow);transition:transform .25s,box-shadow .25s,border-color .25s;display:flex;flex-direction:column}
-.card:hover{transform:translateY(-6px);box-shadow:var(--shadow-up);border-color:#C7D6FB}
-.card .icon{width:52px;height:52px;border-radius:12px;display:grid;place-items:center;margin-bottom:1.4rem}
-.card .icon .ico{width:26px;height:26px}
-.c-def .icon{background:var(--primary-tint);color:var(--primary)}
-.c-atk .icon{background:var(--red-tint);color:var(--red)}
-.c-edu .icon{background:var(--amber-tint);color:var(--amber)}
+.cards{display:grid;grid-template-columns:repeat(2,1fr);gap:3.4rem 1.5rem;margin-top:1.4rem}
+.card{--c:var(--primary);--ct:var(--primary-tint);background:var(--ct);border:none;border-radius:18px;padding:2.6rem 1.8rem 2rem;transition:transform .25s,box-shadow .25s;display:flex;flex-direction:column}
+.card.c-atk{--c:var(--red);--ct:var(--red-tint)}
+.card.c-edu{--c:var(--amber);--ct:var(--amber-tint)}
+.card:hover{transform:translateY(-5px);box-shadow:0 16px 36px rgba(14,27,44,.12)}
+.card .icon{width:54px;height:54px;border-radius:50%;display:grid;place-items:center;margin:-54px 0 1.2rem;background:var(--c);color:#fff;box-shadow:0 8px 16px rgba(14,27,44,.16)}
+.card .icon .ico{width:27px;height:27px}
 .card h3{font-size:1.35rem;margin-bottom:.35rem}
 .card .sub{color:var(--muted);margin:0 0 1.2rem}
 .ticks{list-style:none;margin:0 0 1.4rem;padding:0;display:grid;gap:.6rem}
 .ticks li{display:flex;gap:.6rem;font-size:.98rem;line-height:1.45}
-.ticks li::before{content:"";flex:none;width:18px;height:18px;margin-top:.1em;border-radius:50%;background:var(--primary-tint) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%231D4ED8' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 12.5l4 4 8-9'/%3E%3C/svg%3E") center/12px no-repeat}
+.ticks li::before{content:"";flex:none;width:18px;height:18px;margin-top:.1em;border-radius:50%;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23334155' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 12.5l4 4 8-9'/%3E%3C/svg%3E") center/12px no-repeat}
 .c-atk .ticks li::before{background-color:var(--red-tint);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23B91C1C' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 12.5l4 4 8-9'/%3E%3C/svg%3E")}
 .c-edu .ticks li::before{background-color:var(--amber-tint);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23B45309' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 12.5l4 4 8-9'/%3E%3C/svg%3E")}
 .chips{list-style:none;margin:auto 0 0;padding:1.2rem 0 0;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;gap:.45rem}
@@ -207,9 +206,10 @@ h1,h2,h3{text-wrap:balance}
 .head h2{position:relative;padding-bottom:1.1rem}
 .head h2::after{content:"";position:absolute;left:0;bottom:0;width:52px;height:4px;border-radius:999px;background:linear-gradient(90deg,var(--primary),var(--accent))}
 
-.card,.lab{position:relative;overflow:hidden}
-.card::before,.lab::before{content:"";position:absolute;left:0;top:0;width:100%;height:3px;background:linear-gradient(90deg,var(--primary),var(--accent));transform:scaleX(0);transform-origin:left;transition:transform .35s ease}
-.card:hover::before,.lab:hover::before{transform:scaleX(1)}
+.card{position:relative}
+.lab{position:relative;overflow:hidden}
+.lab::before{content:"";position:absolute;left:0;top:0;width:100%;height:3px;background:linear-gradient(90deg,var(--primary),var(--accent));transform:scaleX(0);transform-origin:left;transition:transform .35s ease}
+.lab:hover::before{transform:scaleX(1)}
 .card .icon,.lab .icon{transition:transform .3s ease}
 .card:hover .icon,.lab:hover .icon{transform:scale(1.07) rotate(-3deg)}
 
