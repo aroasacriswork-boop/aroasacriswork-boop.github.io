@@ -183,6 +183,11 @@ section{padding:6rem 0}
 .lab p{margin:0;color:#9fb0c3;font-size:.9rem;line-height:1.4}
 .lab .go{flex:none;margin-top:.3rem;color:var(--accent);transition:transform .25s}
 .lab:hover .go{transform:translateX(4px)}
+.labs li.has-pdf{display:flex;flex-direction:column}
+.labs li.has-pdf>.lab{height:auto;flex:1}
+.pdf-dl{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;align-self:stretch;margin-top:.7rem;padding:.65rem 1rem;font-family:var(--mono);font-size:.82rem;font-weight:700;color:#0E1B2C;background:var(--accent);border-radius:11px;text-decoration:none;transition:transform .2s,box-shadow .2s}
+.pdf-dl:hover{transform:translateY(-2px);box-shadow:0 10px 22px rgba(132,204,22,.32)}
+.pdf-dl svg{width:15px;height:15px;flex:none}
 
 /* Ética */
 .ethics{display:grid;grid-template-columns:repeat(6,1fr);gap:1.5rem;list-style:none;margin:0;padding:0}
@@ -566,9 +571,9 @@ html{scrollbar-color:var(--primary) transparent}
         <details class="lab-group" open>
           <summary><span class="lg-title" data-i18n="labGroupPentest">Laboratorios de Pentest</span><span class="lg-count">4</span><svg class="ico chev" aria-hidden="true"><use href="#i-chevron"/></svg></summary>
           <ul class="labs">
-            <li><a class="lab" href="https://github.com/aroasacriswork-boop/laboratorios/tree/main/01-pentest-metasploitable2"><span class="icon"><svg class="ico" aria-hidden="true"><use href="#i-target"/></svg></span><div><h3 data-i18n="lab2t">Pentest de Metasploitable2</h3><code class="pth">~/01-pentest-metasploitable2</code><p data-i18n="lab2d">17 hallazgos, explotación y remediación en una máquina Linux vulnerable</p></div><svg class="ico go" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
-            <li><a class="lab" href="https://github.com/aroasacriswork-boop/laboratorios/tree/main/02-active-directory-lab"><span class="icon"><svg class="ico" aria-hidden="true"><use href="#i-net"/></svg></span><div><h3 data-i18n="lab3t">Active Directory</h3><code class="pth">~/02-active-directory-lab</code><p data-i18n="lab3d">Pentest de un dominio Windows propio: AS-REP Roasting, Kerberoasting y password spraying</p></div><svg class="ico go" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
-            <li><a class="lab" href="https://github.com/aroasacriswork-boop/laboratorios/tree/main/03-dc1-vulnhub"><span class="icon"><svg class="ico" aria-hidden="true"><use href="#i-web"/></svg></span><div><h3 data-i18n="lab4t">DC-1 (VulnHub)</h3><code class="pth">~/03-dc1-vulnhub</code><p data-i18n="lab4d">Pentest web a ciegas hasta root: Drupalgeddon2, inyección SQL, SUID en find y fuerza bruta SSH</p></div><svg class="ico go" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
+            <li class="has-pdf"><a class="lab" href="https://github.com/aroasacriswork-boop/laboratorios/tree/main/01-pentest-metasploitable2"><span class="icon"><svg class="ico" aria-hidden="true"><use href="#i-target"/></svg></span><div><h3 data-i18n="lab2t">Pentest de Metasploitable2</h3><code class="pth">~/01-pentest-metasploitable2</code><p data-i18n="lab2d">17 hallazgos, explotación y remediación en una máquina Linux vulnerable</p></div><svg class="ico go" aria-hidden="true"><use href="#i-arrow"/></svg></a><a class="pdf-dl" href="informes/metasploitable2.pdf" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v11M8 10l4 4 4-4M5 21h14"/></svg><span data-i18n="labpdf">Descargar informe (PDF)</span></a></li>
+            <li class="has-pdf"><a class="lab" href="https://github.com/aroasacriswork-boop/laboratorios/tree/main/02-active-directory-lab"><span class="icon"><svg class="ico" aria-hidden="true"><use href="#i-net"/></svg></span><div><h3 data-i18n="lab3t">Active Directory</h3><code class="pth">~/02-active-directory-lab</code><p data-i18n="lab3d">Pentest de un dominio Windows propio: AS-REP Roasting, Kerberoasting y password spraying</p></div><svg class="ico go" aria-hidden="true"><use href="#i-arrow"/></svg></a><a class="pdf-dl" href="informes/active-directory.pdf" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v11M8 10l4 4 4-4M5 21h14"/></svg><span data-i18n="labpdf">Descargar informe (PDF)</span></a></li>
+            <li class="has-pdf"><a class="lab" href="https://github.com/aroasacriswork-boop/laboratorios/tree/main/03-dc1-vulnhub"><span class="icon"><svg class="ico" aria-hidden="true"><use href="#i-web"/></svg></span><div><h3 data-i18n="lab4t">DC-1 (VulnHub)</h3><code class="pth">~/03-dc1-vulnhub</code><p data-i18n="lab4d">Pentest web a ciegas hasta root: Drupalgeddon2, inyección SQL, SUID en find y fuerza bruta SSH</p></div><svg class="ico go" aria-hidden="true"><use href="#i-arrow"/></svg></a><a class="pdf-dl" href="informes/dc1-vulnhub.pdf" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v11M8 10l4 4 4-4M5 21h14"/></svg><span data-i18n="labpdf">Descargar informe (PDF)</span></a></li>
             <li><a class="lab" href="https://github.com/aroasacriswork-boop/laboratorios/tree/main/04-rootme-tryhackme"><span class="icon"><svg class="ico" aria-hidden="true"><use href="#i-term"/></svg></span><div><h3 data-i18n="lab5t">RootMe (TryHackMe)</h3><code class="pth">~/04-rootme-tryhackme</code><p data-i18n="lab5d">Sala web a root: subida con bypass de extensión a webshell y escalada por SUID en python</p></div><svg class="ico go" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
           </ul>
         </details>
@@ -684,7 +689,7 @@ html{scrollbar-color:var(--primary) transparent}
     lab4t:'DC-1 (VulnHub)', lab4d:'Blind web pentest to root: Drupalgeddon2, SQL injection, SUID on find and SSH brute force',
     lab5t:'RootMe (TryHackMe)', lab5d:'Web room to root: file upload bypass to a webshell and SUID-on-python privilege escalation',
     lab6t:'LLM chatbot audit', lab6d:'Security audit of an AI chatbot (OWASP Top 10 for LLM): prompt injection, data leakage and mitigation',
-    repoBtn:'See the full repository',
+    repoBtn:'See the full repository', labpdf:'Download report (PDF)',
     toolsTitle:'Tools', toolsIntro:'The toolkit I use in my labs, organised by area.',
     tcNet:'Network & traffic', tcWeb:'Web exploitation', tcExp:'Exploitation & post-exploitation', tcAd:'Active Directory', tcCrack:'Password cracking', tcVuln:'Vulnerability assessment', tcSys:'Systems & environment',
     ethTitle:'Professional ethics', ethIntro:'My work follows the principles of ethical hacking.',
