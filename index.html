@@ -312,6 +312,11 @@ html{scrollbar-color:var(--primary) transparent}
 .edu-item p{margin:0;color:#9fb0c3;font-size:.92rem;line-height:1.4}
 .edu-item .st{margin-left:auto;flex:none;font-size:.75rem;font-weight:700;padding:.22rem .6rem;border-radius:999px;background:var(--primary-tint);color:var(--primary)}
 .edu-item .st.now{background:var(--amber-tint);color:var(--amber)}
+.edu-asir{align-items:flex-start}
+.edu-asir .icon{margin-top:.15rem}
+.edu-item .skills-label{margin:.95rem 0 .55rem;font-family:var(--mono);font-size:.72rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--accent)}
+.skills{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:.45rem}
+.skills li{font-size:.78rem;font-weight:600;color:#c7d3e1;background:#1b2c49;border:1px solid #2f4063;border-radius:7px;padding:.32rem .68rem;line-height:1.2}
 
 /* Animaciones al bajar */
 .js .reveal{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .7s ease;transition-delay:var(--d,0s)}
@@ -466,7 +471,17 @@ html{scrollbar-color:var(--primary) transparent}
         <details class="lab-group" open>
           <summary><span class="lg-title" data-i18n="formGroup">Mi formación</span><span class="lg-count">3</span><svg class="ico chev" aria-hidden="true"><use href="#i-chevron"/></svg></summary>
           <ul class="edu">
-            <li class="edu-item"><span class="icon"><svg class="ico" aria-hidden="true"><use href="#i-book"/></svg></span><div><h3 data-i18n="edu1t">CFGS ASIR</h3><p data-i18n="edu1d">Administración de Sistemas Informáticos en Red</p></div></li>
+            <li class="edu-item edu-asir"><span class="icon"><svg class="ico" aria-hidden="true"><use href="#i-book"/></svg></span><div><h3 data-i18n="edu1t">CFGS ASIR</h3><p data-i18n="edu1d">Administración de Sistemas Informáticos en Red</p>
+              <p class="skills-label" data-i18n="asirLabel">Competencias clave</p>
+              <ul class="skills">
+                <li data-i18n="asir1">Linux y Windows Server</li>
+                <li data-i18n="asir2">Redes TCP/IP</li>
+                <li data-i18n="asir3">Servicios de red</li>
+                <li data-i18n="asir4">Seguridad y alta disponibilidad</li>
+                <li data-i18n="asir5">Bases de datos SQL</li>
+                <li data-i18n="asir6">Virtualización</li>
+                <li data-i18n="asir7">Scripting (Bash/PowerShell)</li>
+              </ul></div></li>
             <li class="edu-item"><span class="icon"><svg class="ico" aria-hidden="true"><use href="#i-web"/></svg></span><div><h3 data-i18n="edu2t">Inglés B2</h3><p data-i18n="edu2d">EF English, nivel B2</p></div></li>
             <li class="edu-item"><span class="icon"><svg class="ico" aria-hidden="true"><use href="#i-flask"/></svg></span><div><h3 data-i18n="edu3t">Laboratorios y writeups</h3><p data-i18n="edu3d">Práctica documentada en mi GitHub</p></div></li>
           </ul>
@@ -569,6 +584,7 @@ html{scrollbar-color:var(--primary) transparent}
     formTitle:'Education', formIntro:'My formal education and the learning I keep up to date.',
     formGroup:'My education',
     edu1t:'ASIR (vocational degree)', edu1d:'Network Systems Administration', edu1s:'In progress',
+    asirLabel:'Key skills', asir1:'Linux & Windows Server', asir2:'TCP/IP networking', asir3:'Network services', asir4:'Security & high availability', asir5:'SQL databases', asir6:'Virtualization', asir7:'Scripting (Bash/PowerShell)',
     edu2t:'English B2', edu2d:'EF English, B2 level', edu2s:'In progress',
     edu3t:'Labs and writeups', edu3d:'Documented practice on my GitHub', edu3s:'Ongoing',
     pathTitle:'Path', pathIntro:'Where I come from and where I am heading.',
