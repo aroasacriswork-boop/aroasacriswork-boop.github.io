@@ -506,6 +506,12 @@ html{scrollbar-color:var(--primary) transparent}
           </ul>
         </details>
         <details class="lab-group" open>
+          <summary><span class="lg-title" data-i18n="labGroupVA">Evaluación de vulnerabilidades</span><span class="lg-count">1</span><svg class="ico chev" aria-hidden="true"><use href="#i-chevron"/></svg></summary>
+          <ul class="labs">
+            <li><a class="lab" href="informes/vulnerability-assessment-metasploitable2.pdf" target="_blank" rel="noopener"><span class="icon"><svg class="ico" aria-hidden="true"><use href="#i-radar"/></svg></span><div><h3 data-i18n="labVAt">Vulnerability Assessment de Metasploitable2</h3><code class="pth">~/04-vulnerability-assessment-metasploitable2</code><p data-i18n="labVAd">Escaneo con Nmap y NSE: 30 puertos abiertos y 19 hallazgos por severidad, sin explotación</p></div><svg class="ico go" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
+          </ul>
+        </details>
+        <details class="lab-group" open>
           <summary><span class="lg-title" data-i18n="labGroupAI">Seguridad de IA</span><span class="lg-count">1</span><svg class="ico chev" aria-hidden="true"><use href="#i-chevron"/></svg></summary>
           <ul class="labs">
             <li><a class="lab" href="informes/seguridad-ia.pdf" target="_blank" rel="noopener"><span class="icon"><svg class="ico" aria-hidden="true"><use href="#i-chat"/></svg></span><div><h3 data-i18n="lab6t">Auditoría de chatbot LLM</h3><code class="pth">~/seguridad-ia/01-auditoria-chatbot-llm</code><p data-i18n="lab6d">Auditoría de seguridad de un chatbot con IA (OWASP Top 10 for LLM): prompt injection, fuga de datos y mitigación</p></div><svg class="ico go" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
@@ -595,7 +601,8 @@ html{scrollbar-color:var(--primary) transparent}
     certsTitle:'Certifications', certsIntro:'Hands-on certifications recognised in the industry.',
     cert1:'Junior Penetration Tester, by INE Security', cert2:'Security fundamentals, by CompTIA', certOk1:'Certified', certOk2:'In progress',
     labsTitle:'Labs', labsIntro:'Everything I practise is documented in my GitHub repository.',
-    labGroupPentest:'Pentest Labs', labGroupHome:'Homelab', labGroupAI:'AI Security',
+    labGroupPentest:'Pentest Labs', labGroupHome:'Homelab', labGroupAI:'AI Security', labGroupVA:'Vulnerability Assessment',
+    labVAt:'Metasploitable2 Vulnerability Assessment', labVAd:'Nmap + NSE scan: 30 open ports and 19 findings by severity, no exploitation',
     lab1t:'My homelab', lab1d:'pfSense, Kali and Metasploitable2 on a segmented network',
     lab2t:'Metasploitable2 Pentest', lab2d:'17 findings, exploitation and remediation on a vulnerable Linux machine',
     lab3t:'Active Directory', lab3d:'Pentest of my own Windows domain: AS-REP Roasting, Kerberoasting and password spraying',
