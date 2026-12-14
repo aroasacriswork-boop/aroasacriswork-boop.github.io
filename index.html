@@ -94,6 +94,10 @@ img{display:block;max-width:100%}
 .trust b{display:inline-flex;align-items:center;gap:.4rem;color:var(--ink);font-weight:600;background:var(--bg);border:1px solid var(--line);padding:.3rem .7rem;border-radius:8px}
 .trust b .ico{width:16px;height:16px;color:var(--green)}
 .trust-logo{height:30px;width:auto;object-fit:contain}
+.hero-tools{margin-top:1.35rem}
+.hero-tools .ht-label{display:block;font-size:.9rem;font-weight:600;color:#9fb0c3;margin-bottom:.55rem}
+.hero-tools .tool{font-size:.82rem;padding:.34rem .72rem;gap:.42rem}
+.hero-tools .tool .tool-ic{height:16px}
 .portrait{position:relative;justify-self:center;width:min(100%,270px)}
 .portrait::before{content:none}
 .portrait img{position:relative;width:100%;aspect-ratio:1;object-fit:cover;border-radius:22px;box-shadow:0 22px 50px rgba(14,27,44,.22);background:var(--surface)}
@@ -375,14 +379,13 @@ html{scrollbar-color:var(--primary) transparent}
   <symbol id="i-chat" viewBox="0 0 24 24"><path d="M5 5h14a1 1 0 0 1 1 1v8a1 1 0 0 1-1 1H9l-4 3V6a1 1 0 0 1 1-1z"/></symbol>
 </svg>
 
-<a class="skip" href="#que-hago" data-i18n="skip">Saltar al contenido</a>
+<a class="skip" href="#certificaciones" data-i18n="skip">Saltar al contenido</a>
 
 <header class="top">
   <div class="wrap">
     <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu">Menú</button>
     <nav aria-label="Secciones" data-i18n-aria="navLabel">
       <ul class="menu" id="menu">
-        <li><a href="#que-hago" data-i18n="navWhat">Qué hago</a></li>
         <li><a href="#herramientas" data-i18n="navTools">Herramientas</a></li>
         <li><a href="#formacion" data-i18n="navForm">Formación</a></li>
         <li><a href="#laboratorios" data-i18n="navLabs">Laboratorios</a></li>
@@ -416,6 +419,17 @@ html{scrollbar-color:var(--primary) transparent}
           <img class="trust-logo" src="img/cert-ejpt.png" alt="eJPTv2" width="23" height="30">
           <img class="trust-logo" src="img/cert-securityplus.png" alt="CompTIA Security+" width="30" height="30">
         </div>
+        <div class="hero-tools reveal" id="herramientas" style="--d:.44s">
+          <span class="ht-label" data-i18n="toolsTitle">Herramientas</span>
+          <ul class="toolset">
+            <li class="tool"><img class="tool-ic" src="img/tools/linux.png" alt="" aria-hidden="true">Linux</li>
+            <li class="tool"><img class="tool-ic" src="img/tools/windows.png" alt="" aria-hidden="true">Windows</li>
+            <li class="tool"><img class="tool-ic" src="img/tools/wireshark.png" alt="" aria-hidden="true">Wireshark</li>
+            <li class="tool"><img class="tool-ic" src="img/tools/nmap.png" alt="" aria-hidden="true">Nmap</li>
+            <li class="tool"><img class="tool-ic" src="img/tools/burpsuite.png" alt="" aria-hidden="true">Burp Suite</li>
+            <li class="tool"><img class="tool-ic" src="img/tools/metasploit.png" alt="" aria-hidden="true">Metasploit</li>
+          </ul>
+        </div>
       </div>
       <div class="portrait reveal" style="--d:.12s">
         <img src="https://github.com/aroasacriswork-boop.png?size=460" alt="Foto de Aroa Solaz Sacristán" data-i18n-alt="photoAlt" width="270" height="270">
@@ -437,55 +451,6 @@ html{scrollbar-color:var(--primary) transparent}
         <article class="cert reveal" style="--d:.1s">
           <img class="cert-logo" src="img/cert-securityplus.png" alt="Logo CompTIA Security+" width="76" height="76" loading="lazy">
           <div><h3>CompTIA Security+</h3><p class="issuer" data-i18n="cert2">Fundamentos de seguridad, de CompTIA</p></div>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <section id="herramientas" class="alt">
-    <div class="wrap">
-      <div class="head reveal">
-        <h2 data-i18n="toolsTitle">Herramientas</h2>
-      </div>
-      <ul class="toolset reveal">
-        <li class="tool"><img class="tool-ic" src="img/tools/linux.png" alt="" aria-hidden="true">Linux</li>
-        <li class="tool"><img class="tool-ic" src="img/tools/windows.png" alt="" aria-hidden="true">Windows</li>
-        <li class="tool"><img class="tool-ic" src="img/tools/wireshark.png" alt="" aria-hidden="true">Wireshark</li>
-        <li class="tool"><img class="tool-ic" src="img/tools/nmap.png" alt="" aria-hidden="true">Nmap</li>
-        <li class="tool"><img class="tool-ic" src="img/tools/burpsuite.png" alt="" aria-hidden="true">Burp Suite</li>
-        <li class="tool"><img class="tool-ic" src="img/tools/metasploit.png" alt="" aria-hidden="true">Metasploit</li>
-      </ul>
-    </div>
-  </section>
-
-  <section id="que-hago">
-    <div class="wrap">
-      <div class="head reveal">
-        <h2 data-i18n="whatTitle">Qué hago</h2>
-        <p data-i18n="whatIntro">Trabajo la seguridad desde los dos lados: proteger sistemas y ponerlos a prueba.</p>
-      </div>
-      <div class="cards">
-        <article class="card c-def reveal">
-          <div class="icon"><svg class="ico" aria-hidden="true"><use href="#i-shield"/></svg></div>
-          <h3 data-i18n="defTitle">Defensa: Blue Team y SOC</h3>
-          <p class="sub" data-i18n="defSub">Detectar, investigar y responder a amenazas.</p>
-          <ul class="ticks">
-            <li data-i18n="def1">Análisis de tráfico de red con Wireshark</li>
-            <li data-i18n="def2">Detección e investigación de amenazas</li>
-            <li data-i18n="def3">Análisis de logs y respuesta a incidentes</li>
-            <li data-i18n="def4">Administración y bastionado de sistemas Linux y Windows</li>
-          </ul>
-        </article>
-        <article class="card c-atk reveal" style="--d:.1s">
-          <div class="icon"><svg class="ico" aria-hidden="true"><use href="#i-target"/></svg></div>
-          <h3 data-i18n="atkTitle">Ataque: pentesting</h3>
-          <p class="sub" data-i18n="atkSub">Encontrar los fallos antes que un atacante.</p>
-          <ul class="ticks">
-            <li data-i18n="atk1">Reconocimiento y enumeración de redes con Nmap</li>
-            <li data-i18n="atk2">Explotación y post-explotación con Metasploit</li>
-            <li data-i18n="atk3">Pentesting de aplicaciones web con Burp Suite (OWASP Top 10)</li>
-            <li data-i18n="atk4">Iniciándome en bug bounty en HackerOne</li>
-          </ul>
         </article>
       </div>
     </div>
@@ -520,22 +485,22 @@ html{scrollbar-color:var(--primary) transparent}
         <details class="lab-group" open>
           <summary><span class="lg-title" data-i18n="labGroupPentest">Laboratorios de Pentest</span><span class="lg-count">4</span><svg class="ico chev" aria-hidden="true"><use href="#i-chevron"/></svg></summary>
           <ul class="labs">
-            <li class="has-pdf"><a class="lab" href="informes/metasploitable2.pdf" target="_blank" rel="noopener"><span class="icon"><svg class="ico" aria-hidden="true"><use href="#i-target"/></svg></span><div><h3 data-i18n="lab2t">Pentest de Metasploitable2</h3><code class="pth">~/01-pentest-metasploitable2</code><p data-i18n="lab2d">17 hallazgos, explotación y remediación en una máquina Linux vulnerable</p></div><svg class="ico go" aria-hidden="true"><use href="#i-arrow"/></svg></a><a class="pdf-dl" href="informes/metasploitable2.pdf" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v11M8 10l4 4 4-4M5 21h14"/></svg><span data-i18n="labpdf">Descargar informe (PDF)</span></a></li>
-            <li class="has-pdf"><a class="lab" href="informes/active-directory.pdf" target="_blank" rel="noopener"><span class="icon"><svg class="ico" aria-hidden="true"><use href="#i-net"/></svg></span><div><h3 data-i18n="lab3t">Active Directory</h3><code class="pth">~/02-active-directory-lab</code><p data-i18n="lab3d">Pentest de un dominio Windows propio: AS-REP Roasting, Kerberoasting y password spraying</p></div><svg class="ico go" aria-hidden="true"><use href="#i-arrow"/></svg></a><a class="pdf-dl" href="informes/active-directory.pdf" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v11M8 10l4 4 4-4M5 21h14"/></svg><span data-i18n="labpdf">Descargar informe (PDF)</span></a></li>
-            <li class="has-pdf"><a class="lab" href="informes/dc1-vulnhub.pdf" target="_blank" rel="noopener"><span class="icon"><svg class="ico" aria-hidden="true"><use href="#i-web"/></svg></span><div><h3 data-i18n="lab4t">DC-1 (VulnHub)</h3><code class="pth">~/03-dc1-vulnhub</code><p data-i18n="lab4d">Pentest web a ciegas hasta root: Drupalgeddon2, inyección SQL, SUID en find y fuerza bruta SSH</p></div><svg class="ico go" aria-hidden="true"><use href="#i-arrow"/></svg></a><a class="pdf-dl" href="informes/dc1-vulnhub.pdf" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v11M8 10l4 4 4-4M5 21h14"/></svg><span data-i18n="labpdf">Descargar informe (PDF)</span></a></li>
-            <li class="has-pdf"><a class="lab" href="informes/pivoting.pdf" target="_blank" rel="noopener"><span class="icon"><svg class="ico" aria-hidden="true"><use href="#i-term"/></svg></span><div><h3 data-i18n="lab5t">Pivoting (DMZ → interna)</h3><code class="pth">~/05-pivoting-lab</code><p data-i18n="lab5d">Comprometer un host puente y, a través de él, atacar una máquina interna aislada: backdoor de ProFTPD, pivote con SOCKS y escalada por SUID</p></div><svg class="ico go" aria-hidden="true"><use href="#i-arrow"/></svg></a><a class="pdf-dl" href="informes/pivoting.pdf" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v11M8 10l4 4 4-4M5 21h14"/></svg><span data-i18n="labpdf">Descargar informe (PDF)</span></a></li>
+            <li><a class="lab" href="informes/metasploitable2.pdf" target="_blank" rel="noopener"><span class="icon"><svg class="ico" aria-hidden="true"><use href="#i-target"/></svg></span><div><h3 data-i18n="lab2t">Pentest de Metasploitable2</h3><code class="pth">~/01-pentest-metasploitable2</code><p data-i18n="lab2d">17 hallazgos, explotación y remediación en una máquina Linux vulnerable</p></div><svg class="ico go" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
+            <li><a class="lab" href="informes/active-directory.pdf" target="_blank" rel="noopener"><span class="icon"><svg class="ico" aria-hidden="true"><use href="#i-net"/></svg></span><div><h3 data-i18n="lab3t">Active Directory</h3><code class="pth">~/02-active-directory-lab</code><p data-i18n="lab3d">Pentest de un dominio Windows propio: AS-REP Roasting, Kerberoasting y password spraying</p></div><svg class="ico go" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
+            <li><a class="lab" href="informes/dc1-vulnhub.pdf" target="_blank" rel="noopener"><span class="icon"><svg class="ico" aria-hidden="true"><use href="#i-web"/></svg></span><div><h3 data-i18n="lab4t">DC-1 (VulnHub)</h3><code class="pth">~/03-dc1-vulnhub</code><p data-i18n="lab4d">Pentest web a ciegas hasta root: Drupalgeddon2, inyección SQL, SUID en find y fuerza bruta SSH</p></div><svg class="ico go" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
+            <li><a class="lab" href="informes/pivoting.pdf" target="_blank" rel="noopener"><span class="icon"><svg class="ico" aria-hidden="true"><use href="#i-term"/></svg></span><div><h3 data-i18n="lab5t">Pivoting (DMZ → interna)</h3><code class="pth">~/05-pivoting-lab</code><p data-i18n="lab5d">Comprometer un host puente y, a través de él, atacar una máquina interna aislada: backdoor de ProFTPD, pivote con SOCKS y escalada por SUID</p></div><svg class="ico go" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
           </ul>
         </details>
         <details class="lab-group" open>
           <summary><span class="lg-title" data-i18n="labGroupAI">Seguridad de IA</span><span class="lg-count">1</span><svg class="ico chev" aria-hidden="true"><use href="#i-chevron"/></svg></summary>
           <ul class="labs">
-            <li class="has-pdf"><a class="lab" href="informes/seguridad-ia.pdf" target="_blank" rel="noopener"><span class="icon"><svg class="ico" aria-hidden="true"><use href="#i-chat"/></svg></span><div><h3 data-i18n="lab6t">Auditoría de chatbot LLM</h3><code class="pth">~/seguridad-ia/01-auditoria-chatbot-llm</code><p data-i18n="lab6d">Auditoría de seguridad de un chatbot con IA (OWASP Top 10 for LLM): prompt injection, fuga de datos y mitigación</p></div><svg class="ico go" aria-hidden="true"><use href="#i-arrow"/></svg></a><a class="pdf-dl" href="informes/seguridad-ia.pdf" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v11M8 10l4 4 4-4M5 21h14"/></svg><span data-i18n="labpdf">Descargar informe (PDF)</span></a></li>
+            <li><a class="lab" href="informes/seguridad-ia.pdf" target="_blank" rel="noopener"><span class="icon"><svg class="ico" aria-hidden="true"><use href="#i-chat"/></svg></span><div><h3 data-i18n="lab6t">Auditoría de chatbot LLM</h3><code class="pth">~/seguridad-ia/01-auditoria-chatbot-llm</code><p data-i18n="lab6d">Auditoría de seguridad de un chatbot con IA (OWASP Top 10 for LLM): prompt injection, fuga de datos y mitigación</p></div><svg class="ico go" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
           </ul>
         </details>
         <details class="lab-group">
           <summary><span class="lg-title" data-i18n="labGroupHome">Homelab</span><span class="lg-count">1</span><svg class="ico chev" aria-hidden="true"><use href="#i-chevron"/></svg></summary>
           <ul class="labs">
-            <li class="has-pdf"><a class="lab" href="informes/homelab.pdf" target="_blank" rel="noopener"><span class="icon"><svg class="ico" aria-hidden="true"><use href="#i-flask"/></svg></span><div><h3 data-i18n="lab1t">Mi homelab</h3><code class="pth">~/00-homelab</code><p data-i18n="lab1d">pfSense, Kali y Metasploitable2 en una red segmentada</p></div><svg class="ico go" aria-hidden="true"><use href="#i-arrow"/></svg></a><a class="pdf-dl" href="informes/homelab.pdf" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v11M8 10l4 4 4-4M5 21h14"/></svg><span data-i18n="labpdf">Descargar informe (PDF)</span></a></li>
+            <li><a class="lab" href="informes/homelab.pdf" target="_blank" rel="noopener"><span class="icon"><svg class="ico" aria-hidden="true"><use href="#i-flask"/></svg></span><div><h3 data-i18n="lab1t">Mi homelab</h3><code class="pth">~/00-homelab</code><p data-i18n="lab1d">pfSense, Kali y Metasploitable2 en una red segmentada</p></div><svg class="ico go" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
           </ul>
         </details>
       </div>
@@ -551,9 +516,9 @@ html{scrollbar-color:var(--primary) transparent}
       </div>
       <ol class="path">
         <li class="now reveal"><div class="pt"><span data-i18n="s1t">CFGS ASIR</span></div><p class="pn" data-i18n="s1d">Administración de sistemas y redes.</p></li>
-        <li class="done reveal"><div class="pt"><span>eJPTv2</span><span class="ps" data-i18n="tagDone1">Conseguida</span></div><p class="pn" data-i18n="s2d">Certificación práctica de pentesting de INE Security.</p></li>
+        <li class="done reveal"><div class="pt"><span>eJPTv2</span></div><p class="pn" data-i18n="s2d">Certificación práctica de pentesting de INE Security.</p></li>
         <li class="now reveal"><div class="pt"><span>CompTIA Security+</span></div><p class="pn" data-i18n="s3d">Fundamentos de seguridad reconocidos internacionalmente.</p></li>
-        <li class="reveal"><div class="pt"><span data-i18n="s4t">Analista SOC y pentester junior</span><span class="ps" data-i18n="tagNext">Próximo objetivo</span></div><p class="pn" data-i18n="s4d">Mi primer puesto en un equipo de seguridad.</p></li>
+        <li class="reveal"><div class="pt"><span data-i18n="s4t">Pentester junior</span></div><p class="pn" data-i18n="s4d">Mi primer puesto en un equipo de seguridad.</p></li>
       </ol>
     </div>
   </section>
@@ -610,7 +575,7 @@ html{scrollbar-color:var(--primary) transparent}
     s1t:'ASIR degree', tagNow:'In progress', s1d:'Systems and network administration.',
     tagDone1:'Achieved', s2d:'Hands-on penetration testing certification by INE Security.',
     tagDone2:'In progress', s3d:'Internationally recognised security fundamentals.',
-    s4t:'SOC analyst and junior pentester', tagNext:'Next goal', s4d:'My first role in a security team.',
+    s4t:'Junior pentester', tagNext:'Next goal', s4d:'My first role in a security team.',
     s5t:'Senior specialisation', tagGoal:'Goal', s5d:'Grow and specialise in the field.',
     certsTitle:'Certifications', certsIntro:'Hands-on certifications recognised in the industry.',
     cert1:'Junior Penetration Tester, by INE Security', cert2:'Security fundamentals, by CompTIA', certOk1:'Certified', certOk2:'In progress',
