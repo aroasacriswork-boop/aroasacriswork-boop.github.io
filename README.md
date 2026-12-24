@@ -1,2 +1,2 @@
 # aroasacriswork-boop.github.io
-Mi porfolio de ciberseguridad: analista SOC y pentester junior
+Mi porfolio de pentest y red team
