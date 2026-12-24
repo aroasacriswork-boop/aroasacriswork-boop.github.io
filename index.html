@@ -174,6 +174,10 @@ section{padding:6rem 0}
 .cert .issuer{margin:0 0 .7rem;color:var(--muted)}
 .cert .ok{display:inline-flex;align-items:center;gap:.35rem;font-size:.82rem;font-weight:600;color:var(--green);background:var(--green-tint);padding:.2rem .6rem;border-radius:999px}
 .cert .ok .ico{width:14px;height:14px}
+.cert-date{margin-left:.6rem;font-size:.85rem;color:var(--muted)}
+.cert-links{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1rem}
+.cert-links .pdf-dl{align-self:auto;margin-top:0;padding:.55rem .9rem}
+.cert-links .verify{background:var(--bg);box-shadow:inset 0 0 0 1.5px var(--line)}
 .cert .ok.wip{color:var(--amber);background:var(--amber-tint)}
 
 /* Laboratorios */
@@ -413,7 +417,7 @@ html{scrollbar-color:var(--primary) transparent}
         <h1 class="reveal" style="--d:.04s" data-i18n="h1">Aroa Solaz Sacristán</h1>
         <p class="role reveal" style="--d:.08s" data-i18n="role">Pentester Junior</p>
         <p class="pill reveal" style="--d:.2s"><span class="dot" aria-hidden="true"></span><span data-i18n="pill">Disponible para nuevas oportunidades</span></p>
-        <p class="lead reveal" style="--d:.26s" data-i18n="lead">Vengo de la administración de sistemas y redes (ASIR) y me he volcado en el lado ofensivo de la seguridad: me gusta entender a fondo cómo funciona un sistema para descubrir por dónde se rompe. Hago reconocimiento y enumeración de redes con Nmap, explotación y post-explotación con Metasploit y pentesting web siguiendo el OWASP Top 10 con Burp Suite; practico en laboratorios propios y en bug bounty (HackerOne), y documento cada trabajo de principio a fin, de la metodología a la remediación. Ahora preparo la eJPTv2 con la mira puesta en crecer como pentester.</p>
+        <p class="lead reveal" style="--d:.26s" data-i18n="lead">Vengo de la administración de sistemas y redes (ASIR) y me he volcado en el lado ofensivo de la seguridad: me gusta entender a fondo cómo funciona un sistema para descubrir por dónde se rompe. Hago reconocimiento y enumeración de redes con Nmap, explotación y post-explotación con Metasploit y pentesting web siguiendo el OWASP Top 10 con Burp Suite; practico en laboratorios propios y en bug bounty (HackerOne), y documento cada trabajo de principio a fin, de la metodología a la remediación. Estoy certificada en eJPTv2, con la mira puesta en crecer como pentester.</p>
         <div class="actions reveal" style="--d:.32s">
           <a class="btn btn-primary" href="#laboratorios"><span data-i18n="ctaLabs">Ver mis laboratorios</span><svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></a>
           <a class="btn btn-ghost" href="#contacto" data-i18n="ctaContact">Contactar</a>
@@ -450,7 +454,11 @@ html{scrollbar-color:var(--primary) transparent}
       <div class="certs">
         <article class="cert reveal">
           <img class="cert-logo" src="img/cert-ejpt.png" alt="Insignia eJPTv2" width="57" height="76" loading="lazy">
-          <div><h3>eJPTv2</h3><p class="issuer" data-i18n="cert1">Junior Penetration Tester, de INE Security</p><span class="ok"><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg><span data-i18n="certOk1">Certificada</span></span></div>
+          <div><h3>eJPTv2</h3><p class="issuer" data-i18n="cert1">Junior Penetration Tester, de INE Security</p><span class="ok"><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg><span data-i18n="certOk1">Certificada</span></span><span class="cert-date" data-i18n="certDate1">Diciembre de 2026</span>
+            <div class="cert-links">
+              <a class="pdf-dl" href="certificados/ejpt-aroa-solaz.pdf" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#i-search"/></svg><span data-i18n="certView">Ver certificado (PDF)</span></a>
+              <a class="pdf-dl verify" href="https://certs.ine.com/7808ad1e-8006-4e50-9bf5-334d7ce01f51" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg><span data-i18n="certVerify">Verificar en INE</span></a>
+            </div></div>
         </article>
         <article class="cert reveal" style="--d:.1s">
           <img class="cert-logo" src="img/cert-securityplus.png" alt="Logo CompTIA Security+" width="76" height="76" loading="lazy">
@@ -579,7 +587,7 @@ html{scrollbar-color:var(--primary) transparent}
     skip:'Skip to content', navWhat:'What I do', navTools:'Tools', navPath:'Path', navForm:'Education', navLabs:'Labs', navEthics:'Ethics', navContact:'Contact', navCta:'Get in touch',
     pill:'Open to new opportunities', h1:'Aroa Solaz Sacristán',
     role:'Junior Pentester', tagline:'Defensive and offensive cybersecurity',
-    lead:"I come from systems and network administration (ASIR) and I've moved into the offensive side of security: I like to understand exactly how a system works to find where it breaks. I do network reconnaissance and enumeration with Nmap, exploitation and post-exploitation with Metasploit and web pentesting following the OWASP Top 10 with Burp Suite; I practise in my own labs and in bug bounty (HackerOne), and I document every piece of work from start to finish, from methodology to remediation. I'm now preparing for the eJPTv2, with my sights set on growing as a pentester.",
+    lead:"I come from systems and network administration (ASIR) and I've moved into the offensive side of security: I like to understand exactly how a system works to find where it breaks. I do network reconnaissance and enumeration with Nmap, exploitation and post-exploitation with Metasploit and web pentesting following the OWASP Top 10 with Burp Suite; I practise in my own labs and in bug bounty (HackerOne), and I document every piece of work from start to finish, from methodology to remediation. I'm eJPTv2 certified, with my sights set on growing as a pentester.",
     ctaLabs:'See my labs', ctaContact:'Get in touch', certified:'Certifications', badgeOk1:'Certified', badgeOk2:'In progress', secPlusWip:'· in progress',
     whatTitle:'What I do', whatIntro:'I work on security from both sides: protecting systems and putting them to the test.',
     defTitle:'Defence: Blue Team and SOC', defSub:'Detect, investigate and respond to threats.',
@@ -599,7 +607,7 @@ html{scrollbar-color:var(--primary) transparent}
     s4t:'Junior pentester', tagNext:'Next goal', s4d:'My first role in a security team.',
     s5t:'Senior specialisation', tagGoal:'Goal', s5d:'Grow and specialise in the field.',
     certsTitle:'Certifications', certsIntro:'Hands-on certifications recognised in the industry.',
-    cert1:'Junior Penetration Tester, by INE Security', cert2:'Security fundamentals, by CompTIA', certOk1:'Certified', certOk2:'In progress',
+    cert1:'Junior Penetration Tester, by INE Security', cert2:'Security fundamentals, by CompTIA', certOk1:'Certified', certDate1:'December 2026', certView:'View certificate (PDF)', certVerify:'Verify at INE', certOk2:'In progress',
     labsTitle:'Labs', labsIntro:'Everything I practise is documented in my GitHub repository.',
     labGroupPentest:'Pentest Labs', labGroupHome:'Homelab', labGroupAI:'AI Security', labGroupVA:'Vulnerability Assessment',
     labVAt:'Metasploitable2 Vulnerability Assessment', labVAd:'Nmap + NSE scan: 30 open ports and 19 findings by severity, no exploitation',
