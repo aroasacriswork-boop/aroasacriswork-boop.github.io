@@ -535,7 +535,7 @@ html{scrollbar-color:var(--primary) transparent}
     <div class="wrap">
       <div class="head reveal">
         <h2 data-i18n="labsTitle">Laboratorios</h2>
-        <p data-i18n="labsIntro">Mis proyectos de defensa. Los dos primeros ya tienen su informe; los demás están en preparación.</p>
+        <p data-i18n="labsIntro">Mis proyectos de defensa. Tres ya tienen su informe; los demás están en preparación.</p>
       </div>
       <div class="lab-groups">
         <details class="lab-group" open>
@@ -562,7 +562,10 @@ html{scrollbar-color:var(--primary) transparent}
         <details class="lab-group" open>
           <summary><span class="lg-title" data-i18n="labGroupPhish">Análisis de phishing</span><svg class="ico chev" aria-hidden="true"><use href="#i-chevron"/></svg></summary>
           <ul class="labs">
-            <li><div class="lab soon"><span class="icon"><svg class="ico" aria-hidden="true"><use href="#i-chat"/></svg></span><div><h3 data-i18n="lab6t">Análisis de un correo sospechoso</h3><code class="pth">~/06-analisis-phishing</code><p data-i18n="lab6d">Revisar cabeceras, enlaces y adjuntos para decidir si es una amenaza</p></div><span class="tag" data-i18n="soon">Próximamente</span></div></li>
+            <li class="has-pdf" style="grid-column:1/-1"><a class="lab" href="informes/analisis-phishing.pdf" data-href-es="informes/analisis-phishing.pdf" data-href-en="informes/phishing-analysis-en.pdf" target="_blank" rel="noopener"><span class="icon"><svg class="ico" aria-hidden="true"><use href="#i-chat"/></svg></span><div><h3 data-i18n="lab6t">Análisis de correos sospechosos</h3><code class="pth">~/phishing-norvia</code><p data-i18n="lab6d">Analicé cuatro correos por dentro, tres de ellos reales. Tres son phishing, y dos comparten la misma red de envío. El cuarto quedó como dudoso, con los pasos para resolverlo y una guía de respuesta.</p></div><svg class="ico go" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+              <div class="cert-links">
+                <a class="pdf-dl" href="informes/analisis-phishing.pdf" data-href-es="informes/analisis-phishing.pdf" data-href-en="informes/phishing-analysis-en.pdf" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#i-search"/></svg><span data-i18n="labPdf">Ver informe (PDF)</span></a>
+              </div></li>
           </ul>
         </details>
         <details class="lab-group">
@@ -671,7 +674,7 @@ html{scrollbar-color:var(--primary) transparent}
     certView:'View certificate (PDF)',
     certVerify:'Verify at INE',
     labsTitle:'Labs',
-    labsIntro:'My defence projects. The first two already have their reports; the rest are in progress.',
+    labsIntro:'My defence projects. Three already have their reports; the rest are in progress.',
     labPdf:'View report (PDF)',
     labGroupHome:"Homelab",
     lab1t:"SIEM: attack detection",
@@ -685,7 +688,7 @@ html{scrollbar-color:var(--primary) transparent}
     lab5t:"Secure Server",
     lab5d:"I built the Windows domain of a fictional company, found seven flaws, fixed six and mitigated the other. Then I attacked it to test the defence and investigated the attack in the logs.",
     lab6t:"Suspicious email analysis",
-    lab6d:"Check headers, links and attachments to decide whether it is a threat",
+    lab6d:"I analysed four emails from the inside, three of them real. Three are phishing, and two share the same sending network. The fourth was marked as doubtful, with the steps to settle it and a response guide.",
     toolsTitle:'Tools',
     contactTitle:'Let’s talk',
     contactIntro:'I am open to opportunities as a cybersecurity or SOC analyst. Write to me and I will get back to you as soon as possible.',
