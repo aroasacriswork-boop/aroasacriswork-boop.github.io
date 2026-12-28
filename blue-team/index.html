@@ -535,7 +535,7 @@ html{scrollbar-color:var(--primary) transparent}
     <div class="wrap">
       <div class="head reveal">
         <h2 data-i18n="labsTitle">Laboratorios</h2>
-        <p data-i18n="labsIntro">Mis proyectos de defensa. Tres ya tienen su informe; los demás están en preparación.</p>
+        <p data-i18n="labsIntro">Mis proyectos de defensa. Cuatro ya tienen su informe; los demás están en preparación.</p>
       </div>
       <div class="lab-groups">
         <details class="lab-group" open>
@@ -554,7 +554,10 @@ html{scrollbar-color:var(--primary) transparent}
               <div class="cert-links">
                 <a class="pdf-dl" href="informes/siem-deteccion.pdf" data-href-es="informes/siem-deteccion.pdf" data-href-en="informes/siem-detection-en.pdf" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#i-search"/></svg><span data-i18n="labPdf">Ver informe (PDF)</span></a>
               </div></li>
-            <li><div class="lab soon"><span class="icon"><svg class="ico" aria-hidden="true"><use href="#i-net"/></svg></span><div><h3 data-i18n="lab2t">Análisis de tráfico</h3><code class="pth">~/02-analisis-trafico</code><p data-i18n="lab2d">Investigar capturas de red con Wireshark para encontrar actividad sospechosa</p></div><span class="tag" data-i18n="soon">Próximamente</span></div></li>
+            <li class="has-pdf" style="grid-column:1/-1"><a class="lab" href="informes/analisis-trafico.pdf" data-href-es="informes/analisis-trafico.pdf" data-href-en="informes/traffic-analysis-en.pdf" target="_blank" rel="noopener"><span class="icon"><svg class="ico" aria-hidden="true"><use href="#i-net"/></svg></span><div><h3 data-i18n="lab2t">Análisis de tráfico de red</h3><code class="pth">~/trafico-norvia</code><p data-i18n="lab2d">Con Wireshark seguí un escaneo, un ataque de contraseñas y una clave sin cifrar. Después investigué una captura desconocida y encontré un equipo infectado que enviaba las nóminas a su atacante.</p></div><svg class="ico go" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+              <div class="cert-links">
+                <a class="pdf-dl" href="informes/analisis-trafico.pdf" data-href-es="informes/analisis-trafico.pdf" data-href-en="informes/traffic-analysis-en.pdf" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#i-search"/></svg><span data-i18n="labPdf">Ver informe (PDF)</span></a>
+              </div></li>
             <li><div class="lab soon"><span class="icon"><svg class="ico" aria-hidden="true"><use href="#i-search"/></svg></span><div><h3 data-i18n="lab3t">Análisis de logs</h3><code class="pth">~/03-analisis-logs</code><p data-i18n="lab3d">Reconstruir un incidente a partir de los registros de Windows y Linux</p></div><span class="tag" data-i18n="soon">Próximamente</span></div></li>
             <li><div class="lab soon"><span class="icon"><svg class="ico" aria-hidden="true"><use href="#i-flag"/></svg></span><div><h3 data-i18n="lab4t">Respuesta a incidentes</h3><code class="pth">~/04-respuesta-incidentes</code><p data-i18n="lab4d">De la alerta al informe: contención, análisis y recuperación</p></div><span class="tag" data-i18n="soon">Próximamente</span></div></li>
           </ul>
@@ -674,13 +677,13 @@ html{scrollbar-color:var(--primary) transparent}
     certView:'View certificate (PDF)',
     certVerify:'Verify at INE',
     labsTitle:'Labs',
-    labsIntro:'My defence projects. Three already have their reports; the rest are in progress.',
+    labsIntro:'My defence projects. Four already have their reports; the rest are in progress.',
     labPdf:'View report (PDF)',
     labGroupHome:"Homelab",
     lab1t:"SIEM: attack detection",
     lab1d:"I connected the fictional company's server to Splunk and created four alerts. I tested them with a brute-force attack and a new administrator, investigated whether the attacker had got in and wrote a response guide.",
-    lab2t:"Traffic analysis",
-    lab2d:"Investigate network captures with Wireshark to find suspicious activity",
+    lab2t:"Network traffic analysis",
+    lab2d:"Using Wireshark, I followed a scan, a password attack and an unencrypted password. Then I investigated an unknown capture and found an infected computer sending the payroll to its attacker.",
     lab3t:"Log analysis",
     lab3d:"Rebuild an incident from Windows and Linux logs",
     lab4t:"Incident response",
